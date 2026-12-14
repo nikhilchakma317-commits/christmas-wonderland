@@ -1,0 +1,456 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Letters to Santa — Christmas Wonderland</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a14075b46e4834bb===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D4AF37',
+        'christmas-red': '#C41E3A',
+        'forest-green': '#165B33',
+        'snow-white': '#F8FAFC',
+        'light-primary': '#9E0027',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C41E3A',
+        'light-on-primary-container': '#FFDADA',
+        'light-secondary': '#286B41',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#AAF0BB',
+        'light-on-secondary-container': '#2D6F45',
+        'light-tertiary': '#735C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#CBA72F',
+        'light-on-tertiary-container': '#4E3D00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#131A33',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D2D9FA',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3FF',
+        'light-surface-container': '#EBEDFF',
+        'light-surface-container-high': '#E3E7FF',
+        'light-surface-container-highest': '#DBE1FF',
+        'light-on-surface': '#131A33',
+        'light-surface-variant': '#FFDAD9',
+        'light-on-surface-variant': '#5B4040',
+        'light-outline': '#8F6F6F',
+        'light-outline-variant': '#E3BEBD',
+        'dark-primary': '#FFB3B4',
+        'dark-on-primary': '#680016',
+        'dark-primary-container': '#C41E3A',
+        'dark-on-primary-container': '#FFDADA',
+        'dark-secondary': '#92D6A3',
+        'dark-on-secondary': '#00391B',
+        'dark-secondary-container': '#07522B',
+        'dark-on-secondary-container': '#81C492',
+        'dark-tertiary': '#E9C349',
+        'dark-on-tertiary': '#3C2F00',
+        'dark-tertiary-container': '#CBA72F',
+        'dark-on-tertiary-container': '#4E3D00',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0A122A',
+        'dark-on-background': '#DBE1FF',
+        'dark-surface': '#0A122A',
+        'dark-surface-dim': '#0A122A',
+        'dark-surface-bright': '#313852',
+        'dark-surface-container-lowest': '#050D25',
+        'dark-surface-container-low': '#131A33',
+        'dark-surface-container': '#171E37',
+        'dark-surface-container-high': '#212942',
+        'dark-surface-container-highest': '#2C344D',
+        'dark-on-surface': '#DBE1FF',
+        'dark-surface-variant': '#5B4040',
+        'dark-on-surface-variant': '#E3BEBD',
+        'dark-outline': '#AA8989',
+        'dark-outline-variant': '#5B4040',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Infant"', 'sans-serif'],
+        'headline': ['"Cormorant Infant"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'mono-lg': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '320ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:wght@600;700&amp;family=Lato:wght@400;700&amp;family=Source+Code+Pro:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    @keyframes flyToNorthPole {
+      0% { transform: translateY(0) scale(1) rotate(0deg); opacity: 1; }
+      40% { transform: translateY(-28px) scale(1.04) rotate(-4deg); opacity: 1; }
+      100% { transform: translateY(-140px) translateX(80px) scale(0.7) rotate(10deg); opacity: 0; }
+    }
+    .animate-fly-away {
+      animation: flyToNorthPole 900ms cubic-bezier(0.2, 0, 0, 1) forwards;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .animate-fly-away { animation: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-christmas-red selection:text-snow-white">
+  <div class="relative min-h-screen flex flex-col overflow-x-hidden bg-dark-surface pb-gutter-xl">
+
+    <!-- Sticky Navigation Shell -->
+    <header class="sticky top-0 z-40 w-full bg-dark-surface/85 backdrop-blur-md border-b border-accent/20">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm md:gap-gutter-md">
+          <a href="../christmas-wonderland-home/ChristmasWonderlandHome.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container-high border border-dark-outline-variant/60 text-dark-on-surface hover:border-accent hover:text-accent font-label text-label-sm transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            <span>Village Home</span>
+          </a>
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-accent text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">mail</span>
+            <span class="font-headline text-title-lg md:text-headline-md text-snow-white tracking-tight">Letter Post Office</span>
+          </div>
+        </div>
+
+        <div class="inline-flex rounded-full bg-dark-surface-container-lowest p-gutter-xs border border-accent/30" role="group" aria-label="Letter gallery filter">
+          <button type="button" id="tab-public-btn" class="px-gutter-md py-gutter-xs rounded-full bg-christmas-red text-snow-white font-label text-label-sm transition-colors duration-state-change">
+            Public Gallery
+          </button>
+          <button type="button" id="tab-private-btn" class="px-gutter-md py-gutter-xs rounded-full text-dark-on-surface hover:text-accent font-label text-label-sm transition-colors duration-state-change">
+            Private Keepsakes
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl mx-auto w-full px-gutter-lg py-gutter-xl flex flex-col gap-gutter-xl">
+      <!-- Intro Header -->
+      <section class="flex flex-col gap-gutter-xs max-w-2xl">
+        <span class="font-label text-label-sm uppercase tracking-wider text-accent">North Pole Express • Wax-Sealed Mail</span>
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-snow-white text-balance">
+          Letters to Santa
+        </h1>
+        <p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+          Write your Christmas wishes, seal them in a keepsake envelope, and send them straight to Santa&#39;s desk. Public letters are checked for kindness before appearing in the gallery.
+        </p>
+      </section>
+
+      <!-- Two-Column Post Office Layout -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- Left: Letter Writing Desk -->
+        <div class="lg:col-span-6 rounded-xl bg-dark-surface-container/90 backdrop-blur-md border border-accent/30 p-gutter-xl shadow-2xl flex flex-col gap-gutter-lg">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h2 class="font-headline text-headline-md text-snow-white">Compose Your Letter</h2>
+            <!-- Animated Envelope Preview -->
+            <div id="envelope-preview" class="transition-transform duration-surface-enter" aria-hidden="true">
+              <svg width="64" height="44" viewBox="0 0 64 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="2" y="4" width="60" height="36" rx="6" fill="#FAF8FF" stroke="#D4AF37" stroke-width="2"></rect>
+                <path d="M4 6L32 25L60 6" stroke="#C41E3A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                <circle cx="32" cy="24" r="6" fill="#C41E3A"></circle>
+              </svg>
+            </div>
+          </div>
+
+          <form id="letter-form" class="flex flex-col gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg text-snow-white">Your Name or Nickname</span>
+              <input type="text" id="sender-name" required maxlength="40" placeholder="e.g. Elena from Maple Street" class="rounded-md bg-dark-surface-container-lowest border-dark-outline-variant text-snow-white font-body text-body-md focus:border-accent focus:ring-accent">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg text-snow-white">Your Letter to Santa</span>
+              <textarea id="letter-body" rows="5" required maxlength="500" placeholder="Dear Santa, this year I am grateful for..." class="rounded-md bg-dark-surface-container-lowest border-dark-outline-variant text-snow-white font-body text-body-md focus:border-accent focus:ring-accent"></textarea>
+            </label>
+
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md pt-gutter-xs">
+              <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+                <input type="checkbox" id="keep-private-toggle" class="rounded text-christmas-red focus:ring-accent bg-dark-surface-container-lowest border-dark-outline-variant">
+                <span class="font-body text-body-md text-dark-on-surface">Keep this letter private (only visible to me)</span>
+              </label>
+
+              <button type="submit" id="send-letter-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-xl py-gutter-sm rounded-full bg-christmas-red text-snow-white font-label text-label-lg border border-accent/50 shadow-lg hover:bg-dark-primary-container active:scale-95 transition-transform duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+                <span data-design-text-token="label-lg">Send to Santa</span>
+              </button>
+            </div>
+          </form>
+
+          <!-- Confirmation Banner -->
+          <div id="letter-confirmation" hidden role="status" class="rounded-lg bg-dark-secondary-container/80 border border-dark-secondary/40 p-gutter-md flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-dark-secondary text-title-lg shrink-0" aria-hidden="true">mark_email_read</span>
+            <div>
+              <p id="confirmation-title" class="font-label text-label-lg text-snow-white">Letter Sent to the North Pole!</p>
+              <p id="confirmation-desc" class="font-body text-body-md text-dark-secondary"></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Animated Envelope Gallery -->
+        <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <h2 id="gallery-heading" class="font-headline text-headline-md text-snow-white">Approved Public Letters</h2>
+            <span id="gallery-count" class="font-label text-label-sm text-dark-tertiary">3 Letters</span>
+          </div>
+
+          <div id="letters-gallery" class="grid grid-cols-1 gap-gutter-md"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      function safeGet(key, fallback) {
+        try {
+          const val = localStorage.getItem(key);
+          return val ? JSON.parse(val) : fallback;
+        } catch (e) {
+          return fallback;
+        }
+      }
+      function safeSet(key, value) {
+        try {
+          localStorage.setItem(key, JSON.stringify(value));
+        } catch (e) {}
+      }
+
+      const defaultPublicLetters = [
+        {
+          id: 'l1',
+          name: 'Sophie, Age 8',
+          body: 'Dear Santa, please give Rudolph an extra crunchy carrot from me! I left warm chocolate chip cookies by the tree.',
+          date: 'Dec 12',
+          isPrivate: false,
+          status: 'approved'
+        },
+        {
+          id: 'l2',
+          name: 'Marcus & Nora',
+          body: 'Dear Santa, this year we are wishing for safe travels home for our whole family and a white Christmas morning.',
+          date: 'Dec 13',
+          isPrivate: false,
+          status: 'approved'
+        },
+        {
+          id: 'l3',
+          name: 'Grandpa Arthur',
+          body: 'Dear Santa, thank you for keeping the magic alive in our village. May everyone reading this find warmth and joy.',
+          date: 'Dec 14',
+          isPrivate: false,
+          status: 'approved'
+        }
+      ];
+
+      let letters = safeGet('cw_santa_letters', defaultPublicLetters);
+      let activeTab = 'public';
+      let openedLetterIds = new Set();
+
+      const tabPublic = document.getElementById('tab-public-btn');
+      const tabPrivate = document.getElementById('tab-private-btn');
+      const galleryHeading = document.getElementById('gallery-heading');
+      const galleryCount = document.getElementById('gallery-count');
+      const gallery = document.getElementById('letters-gallery');
+      const envelopePreview = document.getElementById('envelope-preview');
+      const confirmation = document.getElementById('letter-confirmation');
+      const confirmDesc = document.getElementById('confirmation-desc');
+
+      // Basic client-side moderation filter
+      const blockedTerms = ['spam', 'http://', 'https://', 'buy now'];
+      function moderateContent(text) {
+        const lower = text.toLowerCase();
+        return !blockedTerms.some(term => lower.includes(term));
+      }
+
+      function escapeHtml(str) {
+        return str.replace(/[&<>"']/g, (ch) => ({
+          '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+        }[ch]));
+      }
+
+      function renderGallery() {
+        const filtered = letters.filter((l) =>
+          activeTab === 'public' ? (!l.isPrivate && l.status === 'approved') : l.isPrivate
+        );
+        galleryHeading.textContent = activeTab === 'public' ? 'Approved Public Letters' : 'My Private Keepsakes';
+        galleryCount.textContent = `${filtered.length} ${filtered.length === 1 ? 'Letter' : 'Letters'}`;
+
+        if (filtered.length === 0) {
+          gallery.innerHTML = `
+            <div class="rounded-lg bg-dark-surface-container/80 border border-dark-outline-variant/40 p-gutter-xl text-center">
+              <p class="font-body text-body-md text-dark-on-surface-variant">
+                ${activeTab === 'private' ? 'No private letters yet. Check "Keep this letter private" when sending to save one here.' : 'No public letters yet.'}
+              </p>
+            </div>`;
+          return;
+        }
+
+        gallery.innerHTML = filtered.map((l) => {
+          const isOpen = openedLetterIds.has(l.id);
+          return `
+            <article
+              role="button"
+              tabindex="0"
+              data-letter-id="${l.id}"
+              class="letter-envelope rounded-lg bg-dark-surface-container/90 backdrop-blur-md border ${isOpen ? 'border-accent/60' : 'border-accent/25'} p-gutter-lg shadow-lg hover:border-accent transition-all duration-state-change cursor-pointer flex flex-col gap-gutter-sm"
+            >
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-christmas-red text-title-lg" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">
+                    ${isOpen ? 'drafts' : 'mail'}
+                  </span>
+                  <h3 class="font-headline text-title-lg text-snow-white">${escapeHtml(l.name)}</h3>
+                </div>
+                <span class="font-label text-label-sm text-dark-tertiary">${escapeHtml(l.date)} • ${isOpen ? 'Opened' : 'Tap to Open'}</span>
+              </div>
+              <div class="${isOpen ? '' : 'hidden'} pt-gutter-sm border-t border-dark-outline-variant/40">
+                <p class="font-body text-body-md text-dark-on-surface text-pretty">${escapeHtml(l.body)}</p>
+              </div>
+            </article>`;
+        }).join('');
+
+        gallery.querySelectorAll('.letter-envelope').forEach((card) => {
+          const toggle = () => {
+            const id = card.dataset.letterId;
+            if (openedLetterIds.has(id)) openedLetterIds.delete(id);
+            else openedLetterIds.add(id);
+            renderGallery();
+          };
+          card.addEventListener('click', toggle);
+          card.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              toggle();
+            }
+          });
+        });
+      }
+
+      tabPublic.addEventListener('click', () => {
+        activeTab = 'public';
+        tabPublic.className = 'px-gutter-md py-gutter-xs rounded-full bg-christmas-red text-snow-white font-label text-label-sm transition-colors duration-state-change';
+        tabPrivate.className = 'px-gutter-md py-gutter-xs rounded-full text-dark-on-surface hover:text-accent font-label text-label-sm transition-colors duration-state-change';
+        renderGallery();
+      });
+
+      tabPrivate.addEventListener('click', () => {
+        activeTab = 'private';
+        tabPrivate.className = 'px-gutter-md py-gutter-xs rounded-full bg-christmas-red text-snow-white font-label text-label-sm transition-colors duration-state-change';
+        tabPublic.className = 'px-gutter-md py-gutter-xs rounded-full text-dark-on-surface hover:text-accent font-label text-label-sm transition-colors duration-state-change';
+        renderGallery();
+      });
+
+      document.getElementById('letter-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('sender-name').value.trim();
+        const body = document.getElementById('letter-body').value.trim();
+        const isPrivate = document.getElementById('keep-private-toggle').checked;
+        if (!name || !body) return;
+
+        envelopePreview.classList.remove('animate-fly-away');
+        void envelopePreview.offsetWidth;
+        envelopePreview.classList.add('animate-fly-away');
+
+        const approved = isPrivate || moderateContent(name + ' ' + body);
+        const newLetter = {
+          id: 'l-' + Date.now(),
+          name,
+          body,
+          date: 'Just now',
+          isPrivate,
+          status: approved ? 'approved' : 'pending'
+        };
+        letters.unshift(newLetter);
+        safeSet('cw_santa_letters', letters);
+        openedLetterIds.add(newLetter.id);
+
+        confirmation.hidden = false;
+        if (isPrivate) {
+          confirmDesc.textContent = 'Saved safely in your Private Keepsakes tab.';
+        } else if (approved) {
+          confirmDesc.textContent = 'Approved by North Pole Post Office and added to the Public Gallery!';
+        } else {
+          confirmDesc.textContent = 'Received! Your letter is awaiting elf moderation before public display.';
+        }
+
+        e.target.reset();
+        renderGallery();
+      });
+
+      renderGallery();
+    })();
+  </script>
+
+
+</body></html>

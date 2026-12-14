@@ -1,0 +1,6 @@
+{
+  "name": "Christmas Wonderland",
+  "description": "An interactive snowy storybook Christmas village with a live countdown, 25-day advent calendar, gift room, photo studio, snow globe, memory lane, wish wall, letters to Santa, secret messages, and festive mini-game.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

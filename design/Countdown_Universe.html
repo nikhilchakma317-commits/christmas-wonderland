@@ -1,0 +1,376 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Countdown Universe — Christmas Wonderland</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a14075b46e4834bb===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D4AF37',
+        'christmas-red': '#C41E3A',
+        'forest-green': '#165B33',
+        'snow-white': '#F8FAFC',
+        'light-primary': '#9E0027',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C41E3A',
+        'light-on-primary-container': '#FFDADA',
+        'light-secondary': '#286B41',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#AAF0BB',
+        'light-on-secondary-container': '#2D6F45',
+        'light-tertiary': '#735C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#CBA72F',
+        'light-on-tertiary-container': '#4E3D00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#131A33',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D2D9FA',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3FF',
+        'light-surface-container': '#EBEDFF',
+        'light-surface-container-high': '#E3E7FF',
+        'light-surface-container-highest': '#DBE1FF',
+        'light-on-surface': '#131A33',
+        'light-surface-variant': '#FFDAD9',
+        'light-on-surface-variant': '#5B4040',
+        'light-outline': '#8F6F6F',
+        'light-outline-variant': '#E3BEBD',
+        'dark-primary': '#FFB3B4',
+        'dark-on-primary': '#680016',
+        'dark-primary-container': '#C41E3A',
+        'dark-on-primary-container': '#FFDADA',
+        'dark-secondary': '#92D6A3',
+        'dark-on-secondary': '#00391B',
+        'dark-secondary-container': '#07522B',
+        'dark-on-secondary-container': '#81C492',
+        'dark-tertiary': '#E9C349',
+        'dark-on-tertiary': '#3C2F00',
+        'dark-tertiary-container': '#CBA72F',
+        'dark-on-tertiary-container': '#4E3D00',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0A122A',
+        'dark-on-background': '#DBE1FF',
+        'dark-surface': '#0A122A',
+        'dark-surface-dim': '#0A122A',
+        'dark-surface-bright': '#313852',
+        'dark-surface-container-lowest': '#050D25',
+        'dark-surface-container-low': '#131A33',
+        'dark-surface-container': '#171E37',
+        'dark-surface-container-high': '#212942',
+        'dark-surface-container-highest': '#2C344D',
+        'dark-on-surface': '#DBE1FF',
+        'dark-surface-variant': '#5B4040',
+        'dark-on-surface-variant': '#E3BEBD',
+        'dark-outline': '#AA8989',
+        'dark-outline-variant': '#5B4040',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Infant"', 'sans-serif'],
+        'headline': ['"Cormorant Infant"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'mono-lg': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '320ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:wght@600;700&amp;family=Lato:wght@400;700&amp;family=Source+Code+Pro:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-christmas-red selection:text-snow-white">
+  <div class="relative min-h-screen flex flex-col overflow-x-hidden bg-dark-surface pb-gutter-xl">
+
+    <!-- Sticky Navigation Shell -->
+    <header class="sticky top-0 z-40 w-full bg-dark-surface/85 backdrop-blur-md border-b border-accent/20">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm md:gap-gutter-md">
+          <a href="../christmas-wonderland-home/ChristmasWonderlandHome.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container-high border border-dark-outline-variant/60 text-dark-on-surface hover:border-accent hover:text-accent font-label text-label-sm transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            <span>Village Home</span>
+          </a>
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-accent text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">hourglass_top</span>
+            <span class="font-headline text-title-lg md:text-headline-md text-snow-white tracking-tight">Countdown Universe</span>
+          </div>
+        </div>
+
+        <label class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container-high border border-accent/35 cursor-pointer shrink-0">
+          <input type="checkbox" id="preview-all-toggle" class="rounded text-christmas-red focus:ring-accent bg-dark-surface-container-lowest border-dark-outline-variant">
+          <span class="font-label text-label-sm text-dark-tertiary">Preview All 25 Doors</span>
+        </label>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl mx-auto w-full px-gutter-lg py-gutter-xl flex flex-col gap-gutter-xl">
+      <!-- Live Countdown Hero Panel -->
+      <section class="rounded-xl bg-dark-surface-container/90 backdrop-blur-md border border-accent/35 p-gutter-xl shadow-2xl flex flex-col items-center text-center gap-gutter-lg">
+        <span class="font-label text-label-sm uppercase tracking-wider text-accent">North Pole Observatory • Live Clock</span>
+        <h1 id="universe-title" data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-snow-white text-balance">
+          Countdown to Christmas
+        </h1>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-md w-full max-w-2xl">
+          <div class="rounded-lg bg-dark-surface-container-lowest border border-accent/30 p-gutter-lg">
+            <div id="u-days" class="font-mono text-display-md-mobile md:text-display-md text-snow-white tabular-nums">00</div>
+            <div class="font-label text-label-sm text-dark-on-surface-variant uppercase tracking-wider mt-1">Days</div>
+          </div>
+          <div class="rounded-lg bg-dark-surface-container-lowest border border-accent/30 p-gutter-lg">
+            <div id="u-hours" class="font-mono text-display-md-mobile md:text-display-md text-snow-white tabular-nums">00</div>
+            <div class="font-label text-label-sm text-dark-on-surface-variant uppercase tracking-wider mt-1">Hours</div>
+          </div>
+          <div class="rounded-lg bg-dark-surface-container-lowest border border-accent/30 p-gutter-lg">
+            <div id="u-minutes" class="font-mono text-display-md-mobile md:text-display-md text-snow-white tabular-nums">00</div>
+            <div class="font-label text-label-sm text-dark-on-surface-variant uppercase tracking-wider mt-1">Minutes</div>
+          </div>
+          <div class="rounded-lg bg-dark-surface-container-lowest border border-accent/30 p-gutter-lg">
+            <div id="u-seconds" class="font-mono text-display-md-mobile md:text-display-md text-accent tabular-nums">00</div>
+            <div class="font-label text-label-sm text-dark-on-surface-variant uppercase tracking-wider mt-1">Seconds</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Active Door Reveal Banner -->
+      <section id="door-reveal-panel" hidden class="rounded-xl bg-dark-surface-container-high/95 backdrop-blur-md border border-accent/55 p-gutter-xl shadow-2xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs max-w-2xl">
+          <span id="door-reveal-tag" class="font-label text-label-sm text-accent uppercase tracking-wider">December Day</span>
+          <h2 id="door-reveal-title" class="font-headline text-headline-lg-mobile md:text-headline-lg text-snow-white">Surprise</h2>
+          <p id="door-reveal-body" class="font-body text-body-lg text-dark-on-surface text-pretty"></p>
+        </div>
+        <button type="button" id="close-reveal-btn" class="px-gutter-lg py-gutter-sm rounded-full bg-dark-surface-container text-dark-on-surface border border-dark-outline-variant font-label text-label-sm hover:border-accent shrink-0">
+          Close Door Note
+        </button>
+      </section>
+
+      <!-- 25-Day Advent Calendar Grid -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+          <div>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-snow-white">25-Day Advent Calendar</h2>
+            <p class="font-body text-body-md text-dark-on-surface-variant">Open each December door up to today&#39;s date, or toggle Preview All Doors above.</p>
+          </div>
+          <span id="advent-progress" class="font-label text-label-lg text-dark-tertiary">0 / 25 Opened</span>
+        </div>
+
+        <div id="advent-grid" class="grid grid-cols-2 sm:grid-cols-5 gap-gutter-md items-stretch"></div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      function safeGet(key, fallback) {
+        try {
+          const val = localStorage.getItem(key);
+          return val ? JSON.parse(val) : fallback;
+        } catch (e) {
+          return fallback;
+        }
+      }
+      function safeSet(key, value) {
+        try {
+          localStorage.setItem(key, JSON.stringify(value));
+        } catch (e) {}
+      }
+
+      // 1. Live Countdown
+      function tickCountdown() {
+        const now = new Date();
+        let year = now.getFullYear();
+        let target = new Date(year, 11, 25, 0, 0, 0);
+        if (now.getMonth() === 11 && now.getDate() === 25) {
+          document.getElementById('universe-title').textContent = 'Merry Christmas Day!';
+          ['u-days', 'u-hours', 'u-minutes', 'u-seconds'].forEach(id => {
+            document.getElementById(id).textContent = '00';
+          });
+          return;
+        }
+        if (now > target) {
+          year += 1;
+          target = new Date(year, 11, 25, 0, 0, 0);
+        }
+        const diff = Math.max(0, target - now);
+        document.getElementById('u-days').textContent = String(Math.floor(diff / 86400000)).padStart(2, '0');
+        document.getElementById('u-hours').textContent = String(Math.floor((diff / 3600000) % 24)).padStart(2, '0');
+        document.getElementById('u-minutes').textContent = String(Math.floor((diff / 60000) % 60)).padStart(2, '0');
+        document.getElementById('u-seconds').textContent = String(Math.floor((diff / 1000) % 60)).padStart(2, '0');
+      }
+      tickCountdown();
+      setInterval(tickCountdown, 1000);
+
+      // 2. 25 Advent Surprises
+      const surprises = [
+        { type: 'Quote', title: 'First Frost', text: 'Winter is not a season, it is a celebration.' },
+        { type: 'Mini Activity', title: 'Warm Mug Ritual', text: 'Brew hot cocoa or spiced tea and watch 5 minutes of snowfall.' },
+        { type: 'Gift', title: 'Golden Starlight', text: 'You unlocked a virtual golden ornament for your village tree!' },
+        { type: 'Quote', title: 'Kindness Spark', text: 'A single kind word can warm three winter months.' },
+        { type: 'Mini Activity', title: 'Carol Pick', text: 'Hum or play your favorite childhood Christmas song today.' },
+        { type: 'Gift', title: 'Candy Cane Pass', text: 'Sweet peppermint cheer from the North Pole Bakery.' },
+        { type: 'Quote', title: 'Lantern Glow', text: 'May your days be merry and your nights calm and bright.' },
+        { type: 'Mini Activity', title: 'Photo Memory', text: 'Visit Christmas Memory Lane and pin a favorite winter photo.' },
+        { type: 'Gift', title: 'Elf Sticker', text: 'Official North Pole Scout badge unlocked!' },
+        { type: 'Quote', title: 'Quiet Wonder', text: 'Peace on earth begins in a thankful heart.' },
+        { type: 'Mini Activity', title: 'Text a Friend', text: 'Send a quick "thinking of you" note to someone you miss.' },
+        { type: 'Gift', title: 'Cinnamon Cookie', text: 'Fresh out of Mrs. Claus’s oven—warm and spiced.' },
+        { type: 'Quote', title: 'Starry Night', text: 'Look up tonight; even the smallest star shines in the dark.' },
+        { type: 'Mini Activity', title: 'Snow Globe Shake', text: 'Head to the Snow Globe Garden and swirl a winter flurry.' },
+        { type: 'Gift', title: 'Velvet Ribbon', text: 'A crimson ribbon keepsake for your digital collection.' },
+        { type: 'Quote', title: 'Cozy Hearth', text: 'Home is wherever the people you love gather.' },
+        { type: 'Mini Activity', title: 'Write to Santa', text: 'Drop a wax-sealed wish at the Letter Post Office.' },
+        { type: 'Gift', title: 'Silver Sleigh Bell', text: 'Ring it once for good luck all winter long.' },
+        { type: 'Quote', title: 'Storybook Magic', text: 'Belief is the key that opens every winter door.' },
+        { type: 'Mini Activity', title: 'Photo Booth Pose', text: 'Snap a 4-shot photo strip with festive reindeer antlers.' },
+        { type: 'Gift', title: 'Pinecone Wreath', text: 'Evergreen scent and golden candlelight for your home.' },
+        { type: 'Quote', title: 'Almost There', text: 'The anticipation of Christmas Eve is half the magic.' },
+        { type: 'Mini Activity', title: 'Wish Wall Lantern', text: 'Hang a glowing wish on the Christmas Wish Wall.' },
+        { type: 'Gift', title: 'Christmas Eve Key', text: 'Everything is ready—leave a cookie for Santa tonight!' },
+        { type: 'Grand Finale', title: 'Merry Christmas!', text: 'May today wrap you in love, laughter, and unforgettable memories.' }
+      ];
+
+      const now = new Date();
+      const maxUnlockedDay = now.getMonth() === 11 ? now.getDate() : 25;
+      let openedDoors = new Set(safeGet('cw_advent_opened', []));
+      let previewAll = false;
+
+      const grid = document.getElementById('advent-grid');
+      const revealPanel = document.getElementById('door-reveal-panel');
+      const progress = document.getElementById('advent-progress');
+
+      function renderDoors() {
+        progress.textContent = `${openedDoors.size} / 25 Opened`;
+        grid.innerHTML = surprises.map((s, idx) => {
+          const day = idx + 1;
+          const unlocked = previewAll || day <= maxUnlockedDay;
+          const isOpen = openedDoors.has(day);
+          return `
+            <button
+              type="button"
+              data-day="${day}"
+              ${!unlocked ? 'aria-disabled="true"' : ''}
+              class="advent-door rounded-lg p-gutter-lg border ${
+                isOpen
+                  ? 'bg-dark-surface-container-high border-accent/70'
+                  : unlocked
+                    ? 'bg-dark-surface-container border-accent/30 hover:border-accent hover:-translate-y-1'
+                    : 'bg-dark-surface-container-lowest/70 border-dark-outline-variant/30 opacity-65 cursor-not-allowed'
+              } transition-all duration-state-change flex flex-col items-center justify-center gap-gutter-xs text-center min-h-[120px]"
+            >
+              <span class="font-mono text-headline-md ${isOpen ? 'text-accent' : 'text-snow-white'} tabular-nums">${day}</span>
+              <span class="font-label text-label-sm ${isOpen ? 'text-dark-secondary' : unlocked ? 'text-dark-tertiary' : 'text-dark-on-surface-variant'}">
+                ${isOpen ? s.type : unlocked ? 'Open Door' : `Dec ${day}`}
+              </span>
+              <span class="material-symbols-outlined text-title-md ${isOpen ? 'text-accent' : 'text-dark-on-surface-variant'}" aria-hidden="true">
+                ${isOpen ? 'auto_awesome' : unlocked ? 'door_front' : 'lock'}
+              </span>
+            </button>`;
+        }).join('');
+
+        grid.querySelectorAll('.advent-door').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const day = Number(btn.dataset.day);
+            const unlocked = previewAll || day <= maxUnlockedDay;
+            if (!unlocked) return;
+            openedDoors.add(day);
+            safeSet('cw_advent_opened', Array.from(openedDoors));
+            const s = surprises[day - 1];
+            revealPanel.hidden = false;
+            document.getElementById('door-reveal-tag').textContent = `December ${day} • ${s.type}`;
+            document.getElementById('door-reveal-title').textContent = s.title;
+            document.getElementById('door-reveal-body').textContent = s.text;
+            renderDoors();
+          });
+        });
+      }
+
+      document.getElementById('preview-all-toggle').addEventListener('change', (e) => {
+        previewAll = e.target.checked;
+        renderDoors();
+      });
+
+      document.getElementById('close-reveal-btn').addEventListener('click', () => {
+        revealPanel.hidden = true;
+      });
+
+      renderDoors();
+    })();
+  </script>
+
+
+</body></html>

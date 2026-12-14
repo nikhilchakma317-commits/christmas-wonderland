@@ -1,0 +1,771 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Christmas Photo Booth — Christmas Wonderland</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a14075b46e4834bb===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D4AF37',
+        'christmas-red': '#C41E3A',
+        'forest-green': '#165B33',
+        'snow-white': '#F8FAFC',
+        'light-primary': '#9E0027',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C41E3A',
+        'light-on-primary-container': '#FFDADA',
+        'light-secondary': '#286B41',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#AAF0BB',
+        'light-on-secondary-container': '#2D6F45',
+        'light-tertiary': '#735C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#CBA72F',
+        'light-on-tertiary-container': '#4E3D00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#131A33',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D2D9FA',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3FF',
+        'light-surface-container': '#EBEDFF',
+        'light-surface-container-high': '#E3E7FF',
+        'light-surface-container-highest': '#DBE1FF',
+        'light-on-surface': '#131A33',
+        'light-surface-variant': '#FFDAD9',
+        'light-on-surface-variant': '#5B4040',
+        'light-outline': '#8F6F6F',
+        'light-outline-variant': '#E3BEBD',
+        'dark-primary': '#FFB3B4',
+        'dark-on-primary': '#680016',
+        'dark-primary-container': '#C41E3A',
+        'dark-on-primary-container': '#FFDADA',
+        'dark-secondary': '#92D6A3',
+        'dark-on-secondary': '#00391B',
+        'dark-secondary-container': '#07522B',
+        'dark-on-secondary-container': '#81C492',
+        'dark-tertiary': '#E9C349',
+        'dark-on-tertiary': '#3C2F00',
+        'dark-tertiary-container': '#CBA72F',
+        'dark-on-tertiary-container': '#4E3D00',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0A122A',
+        'dark-on-background': '#DBE1FF',
+        'dark-surface': '#0A122A',
+        'dark-surface-dim': '#0A122A',
+        'dark-surface-bright': '#313852',
+        'dark-surface-container-lowest': '#050D25',
+        'dark-surface-container-low': '#131A33',
+        'dark-surface-container': '#171E37',
+        'dark-surface-container-high': '#212942',
+        'dark-surface-container-highest': '#2C344D',
+        'dark-on-surface': '#DBE1FF',
+        'dark-surface-variant': '#5B4040',
+        'dark-on-surface-variant': '#E3BEBD',
+        'dark-outline': '#AA8989',
+        'dark-outline-variant': '#5B4040',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Infant"', 'sans-serif'],
+        'headline': ['"Cormorant Infant"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'mono-lg': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '320ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:wght@600;700&amp;family=Lato:wght@400;700&amp;family=Source+Code+Pro:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-christmas-red selection:text-snow-white">
+  <div class="relative min-h-screen flex flex-col overflow-x-hidden bg-dark-surface pb-gutter-xl">
+
+    <!-- Sticky Navigation Shell -->
+    <header class="sticky top-0 z-40 w-full bg-dark-surface/85 backdrop-blur-md border-b border-accent/20">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <a href="../christmas-wonderland-home/ChristmasWonderlandHome.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container-high border border-dark-outline-variant/60 text-dark-on-surface hover:border-accent hover:text-accent font-label text-label-sm transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            <span>Village Home</span>
+          </a>
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-accent text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">photo_camera</span>
+            <span class="font-headline text-title-lg md:text-headline-md text-snow-white tracking-tight">Christmas Photo Studio</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <div class="inline-flex rounded-full bg-dark-surface-container-lowest p-gutter-xs border border-accent/30" role="group" aria-label="Booth mode">
+            <button type="button" id="mode-single-btn" class="px-gutter-md py-gutter-xs rounded-full bg-christmas-red text-snow-white font-label text-label-sm transition-colors duration-state-change">
+              Single Portrait
+            </button>
+            <button type="button" id="mode-strip-btn" class="px-gutter-md py-gutter-xs rounded-full text-dark-on-surface hover:text-accent font-label text-label-sm transition-colors duration-state-change">
+              4-Shot Strip
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl mx-auto w-full px-gutter-lg py-gutter-xl flex flex-col gap-gutter-xl">
+      <!-- Intro Header -->
+      <section class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs max-w-2xl">
+          <span class="font-label text-label-sm uppercase tracking-wider text-accent">North Pole Studio • Processed Locally</span>
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-snow-white text-balance">
+            Christmas Photo Booth
+          </h1>
+          <p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+            Strike a pose with your camera or upload a favorite photo. All frames, filters, and stickers are rendered privately in your browser.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <button type="button" id="enable-camera-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-christmas-red text-snow-white font-label text-label-lg border border-accent/40 hover:bg-dark-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">videocam</span>
+            <span data-design-text-token="label-lg">Enable Camera</span>
+          </button>
+
+          <button type="button" id="switch-camera-btn" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-dark-surface-container-high text-dark-on-surface font-label text-label-lg border border-dark-outline-variant/60 hover:border-accent transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">cameraswitch</span>
+            <span>Flip Camera</span>
+          </button>
+
+          <label class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-dark-surface-container-high text-dark-tertiary font-label text-label-lg border border-accent/35 hover:border-accent cursor-pointer transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">upload</span>
+            <span>Upload Photo</span>
+            <input type="file" id="upload-photo-input" accept="image/*" class="hidden">
+          </label>
+        </div>
+      </section>
+
+      <!-- Main Studio Grid -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- Left: Camera & Interactive Canvas Stage -->
+        <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+          <div class="relative w-full aspect-[4/3] rounded-xl bg-dark-surface-container-lowest border border-accent/35 overflow-hidden shadow-2xl flex items-center justify-center">
+            <!-- Live Video Feed -->
+            <video id="camera-video" autoplay playsinline muted class="w-full h-full object-cover" hidden></video>
+
+            <!-- Interactive Compositing Canvas -->
+            <canvas id="photo-canvas" width="800" height="600" class="w-full h-full object-contain cursor-move"></canvas>
+
+            <!-- Countdown Overlay -->
+            <div id="countdown-overlay" hidden class="pointer-events-none absolute inset-0 bg-dark-surface-container-lowest/60 backdrop-blur-sm flex flex-col items-center justify-center gap-gutter-sm">
+              <span id="countdown-number" class="font-mono text-display-lg text-accent tabular-nums drop-shadow-lg">3</span>
+              <span class="font-headline text-headline-md text-snow-white">Smile!</span>
+            </div>
+
+            <!-- Camera Permission / Welcome Overlay -->
+            <div id="camera-placeholder" class="absolute inset-0 bg-dark-surface-container/90 flex flex-col items-center justify-center text-center p-gutter-xl gap-gutter-md">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDVFliilksiiYk52a-7wLIJfBRomUdz9U6Q_Iiy3Ay4WEFP_hgfe3Yf1jJG6bVbvls6ZeJN4y8_ccisgRxtkyM7bVrwLPjEsDf-1lFkTqKLtgEaLIe3fF1kKivDv8ffsRHkDchRdWobuEIo1yRzmMs0q12IjqhvI2HhYuzbglPx7H9m3EmVvg1TXznyfJwHsuhyNXNYFUteQ2O6AVWpuwGTQoquS4HcDck8SGMZqlQZ5THwuQ8csCDaTws" alt="Christmas Photo Studio" class="w-36 h-28 object-cover rounded-md border border-accent/40 shadow-lg" data-stitch-original-src="7518d304b844e376===../../images/photo_booth_card.jpg">
+              <h2 class="font-headline text-headline-md text-snow-white">Ready for Your Holiday Portrait?</h2>
+              <p id="camera-status-msg" class="font-body text-body-md text-dark-on-surface max-w-md">
+                Click &#34;Enable Camera&#34; above to start a live preview, or upload an existing photo from your device.
+              </p>
+            </div>
+          </div>
+
+          <!-- Capture & Strip Controls -->
+          <div class="rounded-lg bg-dark-surface-container border border-accent/25 p-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <button type="button" id="capture-btn" class="inline-flex items-center gap-gutter-xs px-gutter-xl py-gutter-sm rounded-full bg-christmas-red text-snow-white font-label text-label-lg border border-accent/50 shadow-lg hover:bg-dark-primary-container active:scale-95 transition-transform duration-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shutter_speed</span>
+                <span id="capture-btn-label">Take Photo (3s)</span>
+              </button>
+
+              <button type="button" id="retake-btn" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-dark-surface-container-high text-dark-on-surface font-label text-label-lg border border-dark-outline-variant/60 hover:border-accent transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">refresh</span>
+                <span>Retake</span>
+              </button>
+            </div>
+
+            <div class="flex items-center gap-gutter-sm">
+              <span id="strip-progress" class="font-label text-label-sm text-dark-tertiary hidden">Strip: 0 / 4 shots</span>
+              <button type="button" id="share-btn" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-dark-secondary-container text-dark-secondary font-label text-label-lg border border-dark-secondary/35 hover:opacity-90 transition-opacity duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">share</span>
+                <span>Share</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Strip Thumbnail Preview Row (visible in 4-Shot Strip mode) -->
+          <div id="strip-preview-bar" hidden class="rounded-lg bg-dark-surface-container border border-accent/25 p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-sm text-accent uppercase tracking-wider">4-Shot Photo Strip Builder</span>
+              <button type="button" id="clear-strip-btn" class="font-label text-label-sm text-dark-on-surface-variant hover:text-snow-white">Clear Strip</button>
+            </div>
+            <div id="strip-slots" class="grid grid-cols-4 gap-gutter-sm">
+              <div class="aspect-[4/3] rounded-sm bg-dark-surface-container-lowest border border-dark-outline-variant/50 flex items-center justify-center font-label text-label-sm text-dark-on-surface-variant">1</div>
+              <div class="aspect-[4/3] rounded-sm bg-dark-surface-container-lowest border border-dark-outline-variant/50 flex items-center justify-center font-label text-label-sm text-dark-on-surface-variant">2</div>
+              <div class="aspect-[4/3] rounded-sm bg-dark-surface-container-lowest border border-dark-outline-variant/50 flex items-center justify-center font-label text-label-sm text-dark-on-surface-variant">3</div>
+              <div class="aspect-[4/3] rounded-sm bg-dark-surface-container-lowest border border-dark-outline-variant/50 flex items-center justify-center font-label text-label-sm text-dark-on-surface-variant">4</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Frames, Stickers & Adjustments Panel -->
+        <aside class="lg:col-span-5 rounded-xl bg-dark-surface-container/90 backdrop-blur-md border border-accent/30 p-gutter-lg shadow-xl flex flex-col gap-gutter-lg">
+          <!-- 1. Christmas Frames -->
+          <div class="flex flex-col gap-gutter-sm">
+            <h2 class="font-headline text-headline-md text-snow-white">Christmas Frames</h2>
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-gutter-xs" id="frame-picker">
+              <button type="button" data-frame="none" class="frame-btn px-gutter-sm py-gutter-xs rounded-md bg-christmas-red text-snow-white font-label text-label-sm border border-accent/40">No Frame</button>
+              <button type="button" data-frame="santa" class="frame-btn px-gutter-sm py-gutter-xs rounded-md bg-dark-surface-container-high text-dark-on-surface font-label text-label-sm border border-dark-outline-variant/50 hover:border-accent">Santa Claus</button>
+              <button type="button" data-frame="snowy" class="frame-btn px-gutter-sm py-gutter-xs rounded-md bg-dark-surface-container-high text-dark-on-surface font-label text-label-sm border border-dark-outline-variant/50 hover:border-accent">Snowy Night</button>
+              <button type="button" data-frame="tree" class="frame-btn px-gutter-sm py-gutter-xs rounded-md bg-dark-surface-container-high text-dark-on-surface font-label text-label-sm border border-dark-outline-variant/50 hover:border-accent">Pine &amp; Gold</button>
+              <button type="button" data-frame="festive" class="frame-btn px-gutter-sm py-gutter-xs rounded-md bg-dark-surface-container-high text-dark-on-surface font-label text-label-sm border border-dark-outline-variant/50 hover:border-accent">Red &amp; Green</button>
+              <button type="button" data-frame="newyear" class="frame-btn px-gutter-sm py-gutter-xs rounded-md bg-dark-surface-container-high text-dark-on-surface font-label text-label-sm border border-dark-outline-variant/50 hover:border-accent">New Year Gala</button>
+            </div>
+          </div>
+
+          <!-- 2. Draggable Stickers -->
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <h2 class="font-headline text-headline-md text-snow-white">Stickers &amp; Props</h2>
+              <button type="button" id="clear-stickers-btn" class="font-label text-label-sm text-dark-on-surface-variant hover:text-accent">Clear All</button>
+            </div>
+            <p class="font-body text-body-md text-dark-on-surface-variant">Click a prop to place it, then drag it directly on the photo.</p>
+            <div class="grid grid-cols-4 gap-gutter-xs">
+              <button type="button" data-sticker="hat" class="sticker-add-btn px-gutter-xs py-gutter-sm rounded-md bg-dark-surface-container-high hover:border-accent border border-dark-outline-variant/50 font-label text-label-sm text-snow-white">Santa Hat</button>
+              <button type="button" data-sticker="antlers" class="sticker-add-btn px-gutter-xs py-gutter-sm rounded-md bg-dark-surface-container-high hover:border-accent border border-dark-outline-variant/50 font-label text-label-sm text-snow-white">Antlers</button>
+              <button type="button" data-sticker="glasses" class="sticker-add-btn px-gutter-xs py-gutter-sm rounded-md bg-dark-surface-container-high hover:border-accent border border-dark-outline-variant/50 font-label text-label-sm text-snow-white">Glasses</button>
+              <button type="button" data-sticker="beard" class="sticker-add-btn px-gutter-xs py-gutter-sm rounded-md bg-dark-surface-container-high hover:border-accent border border-dark-outline-variant/50 font-label text-label-sm text-snow-white">Beard</button>
+              <button type="button" data-sticker="snowflake" class="sticker-add-btn px-gutter-xs py-gutter-sm rounded-md bg-dark-surface-container-high hover:border-accent border border-dark-outline-variant/50 font-label text-label-sm text-snow-white">Snowflake</button>
+              <button type="button" data-sticker="ornament" class="sticker-add-btn px-gutter-xs py-gutter-sm rounded-md bg-dark-surface-container-high hover:border-accent border border-dark-outline-variant/50 font-label text-label-sm text-snow-white">Ornament</button>
+              <button type="button" data-sticker="lights" class="sticker-add-btn px-gutter-xs py-gutter-sm rounded-md bg-dark-surface-container-high hover:border-accent border border-dark-outline-variant/50 font-label text-label-sm text-snow-white">Lights</button>
+              <button type="button" data-sticker="hohoho" class="sticker-add-btn px-gutter-xs py-gutter-sm rounded-md bg-dark-surface-container-high hover:border-accent border border-dark-outline-variant/50 font-label text-label-sm text-snow-white">Ho Ho Ho!</button>
+            </div>
+            <label class="flex items-center justify-between gap-gutter-md pt-gutter-xs">
+              <span class="font-label text-label-sm text-dark-on-surface">Sticker Size</span>
+              <input type="range" id="sticker-size-slider" min="0.5" max="2" step="0.1" value="1" class="w-40 accent-accent">
+            </label>
+          </div>
+
+          <!-- 3. Filters & Adjustments -->
+          <div class="flex flex-col gap-gutter-sm">
+            <h2 class="font-headline text-headline-md text-snow-white">Filters &amp; Caption</h2>
+            <div class="grid grid-cols-3 gap-gutter-xs" id="filter-picker">
+              <button type="button" data-filter="none" class="filter-btn px-gutter-sm py-gutter-xs rounded-md bg-christmas-red text-snow-white font-label text-label-sm border border-accent/40">Original</button>
+              <button type="button" data-filter="warm" class="filter-btn px-gutter-sm py-gutter-xs rounded-md bg-dark-surface-container-high text-dark-on-surface font-label text-label-sm border border-dark-outline-variant/50">Warm Hearth</button>
+              <button type="button" data-filter="frosty" class="filter-btn px-gutter-sm py-gutter-xs rounded-md bg-dark-surface-container-high text-dark-on-surface font-label text-label-sm border border-dark-outline-variant/50">Frosty</button>
+              <button type="button" data-filter="vintage" class="filter-btn px-gutter-sm py-gutter-xs rounded-md bg-dark-surface-container-high text-dark-on-surface font-label text-label-sm border border-dark-outline-variant/50">Storybook</button>
+              <button type="button" data-filter="bw" class="filter-btn px-gutter-sm py-gutter-xs rounded-md bg-dark-surface-container-high text-dark-on-surface font-label text-label-sm border border-dark-outline-variant/50">Classic B&amp;W</button>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs pt-gutter-xs">
+              <label class="flex items-center justify-between gap-gutter-md">
+                <span class="font-label text-label-sm text-dark-on-surface">Brightness</span>
+                <input type="range" id="brightness-slider" min="60" max="150" value="100" class="w-44 accent-accent">
+              </label>
+              <label class="flex items-center justify-between gap-gutter-md">
+                <span class="font-label text-label-sm text-dark-on-surface">Contrast</span>
+                <input type="range" id="contrast-slider" min="60" max="150" value="100" class="w-44 accent-accent">
+              </label>
+              <label class="flex items-center justify-between gap-gutter-md">
+                <span class="font-label text-label-sm text-dark-on-surface">Zoom / Crop</span>
+                <input type="range" id="zoom-slider" min="1" max="1.6" step="0.05" value="1" class="w-44 accent-accent">
+              </label>
+            </div>
+
+            <label class="flex flex-col gap-gutter-xs pt-gutter-xs">
+              <span class="font-label text-label-sm text-dark-on-surface">Personalized Holiday Text</span>
+              <input type="text" id="custom-caption-input" maxlength="42" placeholder="Merry Christmas from North Pole Square!" class="rounded-md bg-dark-surface-container-lowest border-dark-outline-variant text-snow-white font-body text-body-md focus:border-accent focus:ring-accent">
+            </label>
+          </div>
+
+          <p id="studio-feedback" class="font-body text-body-md text-dark-tertiary" role="status"></p>
+        </aside>
+      </section>
+    </main>
+  </div>
+
+  <script data-stitch-original-script="7518d304b844e376===../../images/photo_booth_card.jpg">
+    (function () {
+      const video = document.getElementById('camera-video');
+      const canvas = document.getElementById('photo-canvas');
+      const ctx = canvas.getContext('2d');
+      const placeholder = document.getElementById('camera-placeholder');
+      const statusMsg = document.getElementById('camera-status-msg');
+      const countdownOverlay = document.getElementById('countdown-overlay');
+      const countdownNum = document.getElementById('countdown-number');
+      const feedback = document.getElementById('studio-feedback');
+
+      let stream = null;
+      let facingMode = 'user';
+      let capturedImage = null;
+      let isStripMode = false;
+      let stripShots = [];
+      let activeFrame = 'none';
+      let activeFilter = 'none';
+      let brightness = 100;
+      let contrast = 100;
+      let zoom = 1;
+      let customCaption = '';
+      let stickers = [];
+      let selectedStickerIdx = -1;
+      let dragging = false;
+
+      // Default festive backdrop if no photo yet
+      const defaultScene = new Image();
+      defaultScene.src = 'https://lh3.googleusercontent.com/aida/ALJJyrDVFliilksiiYk52a-7wLIJfBRomUdz9U6Q_Iiy3Ay4WEFP_hgfe3Yf1jJG6bVbvls6ZeJN4y8_ccisgRxtkyM7bVrwLPjEsDf-1lFkTqKLtgEaLIe3fF1kKivDv8ffsRHkDchRdWobuEIo1yRzmMs0q12IjqhvI2HhYuzbglPx7H9m3EmVvg1TXznyfJwHsuhyNXNYFUteQ2O6AVWpuwGTQoquS4HcDck8SGMZqlQZ5THwuQ8csCDaTws';
+      defaultScene.onload = () => {
+        if (!capturedImage && !stream) renderCanvas();
+      };
+
+      async function startCamera() {
+        if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+          placeholder.hidden = false;
+          statusMsg.textContent = 'Camera access is not supported in this browser. Please upload a photo instead!';
+          return;
+        }
+        try {
+          if (stream) stream.getTracks().forEach(t => t.stop());
+          stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode }, audio: false });
+          video.srcObject = stream;
+          capturedImage = null;
+          placeholder.hidden = true;
+          feedback.textContent = 'Live camera active. Choose a frame or press Take Photo!';
+        } catch (err) {
+          placeholder.hidden = false;
+          statusMsg.textContent = 'Camera permission was declined or no camera was found. You can still upload any photo to decorate!';
+        }
+      }
+
+      document.getElementById('enable-camera-btn').addEventListener('click', startCamera);
+      document.getElementById('switch-camera-btn').addEventListener('click', () => {
+        facingMode = facingMode === 'user' ? 'environment' : 'user';
+        startCamera();
+      });
+
+      document.getElementById('upload-photo-input').addEventListener('change', (e) => {
+        const file = e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = (ev) => {
+          const img = new Image();
+          img.onload = () => {
+            if (stream) {
+              stream.getTracks().forEach(t => t.stop());
+              stream = null;
+            }
+            capturedImage = img;
+            placeholder.hidden = true;
+            renderCanvas();
+            feedback.textContent = 'Photo loaded! Add frames, stickers, and filters on the right.';
+          };
+          img.src = ev.target.result;
+        };
+        reader.readAsDataURL(file);
+      });
+
+      // Mode Toggle
+      const singleBtn = document.getElementById('mode-single-btn');
+      const stripBtn = document.getElementById('mode-strip-btn');
+      const stripBar = document.getElementById('strip-preview-bar');
+      const stripProgress = document.getElementById('strip-progress');
+
+      function setMode(strip) {
+        isStripMode = strip;
+        singleBtn.className = !strip
+          ? 'px-gutter-md py-gutter-xs rounded-full bg-christmas-red text-snow-white font-label text-label-sm transition-colors duration-state-change'
+          : 'px-gutter-md py-gutter-xs rounded-full text-dark-on-surface hover:text-accent font-label text-label-sm transition-colors duration-state-change';
+        stripBtn.className = strip
+          ? 'px-gutter-md py-gutter-xs rounded-full bg-christmas-red text-snow-white font-label text-label-sm transition-colors duration-state-change'
+          : 'px-gutter-md py-gutter-xs rounded-full text-dark-on-surface hover:text-accent font-label text-label-sm transition-colors duration-state-change';
+        stripBar.hidden = !strip;
+        stripProgress.classList.toggle('hidden', !strip);
+        if (!strip) {
+          stripShots = [];
+          renderCanvas();
+        }
+      }
+      singleBtn.addEventListener('click', () => setMode(false));
+      stripBtn.addEventListener('click', () => setMode(true));
+
+      document.getElementById('clear-strip-btn').addEventListener('click', () => {
+        stripShots = [];
+        updateStripSlots();
+        renderCanvas();
+      });
+
+      function updateStripSlots() {
+        const slots = document.getElementById('strip-slots').children;
+        stripProgress.textContent = `Strip: ${stripShots.length} / 4 shots`;
+        for (let i = 0; i < 4; i++) {
+          if (stripShots[i]) {
+            slots[i].innerHTML = `<img src="${stripShots[i].src}" alt="Strip shot ${i + 1}" class="w-full h-full object-cover rounded-sm" />`;
+          } else {
+            slots[i].textContent = String(i + 1);
+          }
+        }
+      }
+
+      // Capture with 3-2-1 Countdown
+      document.getElementById('capture-btn').addEventListener('click', () => {
+        let count = 3;
+        countdownOverlay.hidden = false;
+        countdownNum.textContent = String(count);
+        const timer = setInterval(() => {
+          count--;
+          if (count > 0) {
+            countdownNum.textContent = String(count);
+          } else {
+            clearInterval(timer);
+            countdownOverlay.hidden = true;
+            takeSnapshot();
+          }
+        }, 700);
+      });
+
+      function takeSnapshot() {
+        const temp = document.createElement('canvas');
+        temp.width = 800;
+        temp.height = 600;
+        const tctx = temp.getContext('2d');
+        if (stream && video.readyState >= 2) {
+          tctx.drawImage(video, 0, 0, 800, 600);
+        } else if (capturedImage) {
+          tctx.drawImage(capturedImage, 0, 0, 800, 600);
+        } else if (defaultScene.complete) {
+          tctx.drawImage(defaultScene, 0, 0, 800, 600);
+        }
+        const snapImg = new Image();
+        snapImg.onload = () => {
+          placeholder.hidden = true;
+          if (isStripMode) {
+            if (stripShots.length < 4) stripShots.push(snapImg);
+            updateStripSlots();
+          } else {
+            capturedImage = snapImg;
+          }
+          renderCanvas();
+          feedback.textContent = isStripMode
+            ? `Captured shot ${stripShots.length} of 4!`
+            : 'Portrait captured! Customize frames, filters, or stickers.';
+        };
+        snapImg.src = temp.toDataURL('image/png');
+      }
+
+      document.getElementById('retake-btn').addEventListener('click', () => {
+        capturedImage = null;
+        stripShots = [];
+        updateStripSlots();
+        if (!stream) placeholder.hidden = false;
+        renderCanvas();
+      });
+
+      // Frame & Filter Pickers
+      document.querySelectorAll('.frame-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeFrame = btn.dataset.frame;
+          document.querySelectorAll('.frame-btn').forEach(b => {
+            b.className = b === btn
+              ? 'frame-btn px-gutter-sm py-gutter-xs rounded-md bg-christmas-red text-snow-white font-label text-label-sm border border-accent/40'
+              : 'frame-btn px-gutter-sm py-gutter-xs rounded-md bg-dark-surface-container-high text-dark-on-surface font-label text-label-sm border border-dark-outline-variant/50 hover:border-accent';
+          });
+          renderCanvas();
+        });
+      });
+
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeFilter = btn.dataset.filter;
+          document.querySelectorAll('.filter-btn').forEach(b => {
+            b.className = b === btn
+              ? 'filter-btn px-gutter-sm py-gutter-xs rounded-md bg-christmas-red text-snow-white font-label text-label-sm border border-accent/40'
+              : 'filter-btn px-gutter-sm py-gutter-xs rounded-md bg-dark-surface-container-high text-dark-on-surface font-label text-label-sm border border-dark-outline-variant/50';
+          });
+          renderCanvas();
+        });
+      });
+
+      document.getElementById('brightness-slider').addEventListener('input', (e) => { brightness = Number(e.target.value); renderCanvas(); });
+      document.getElementById('contrast-slider').addEventListener('input', (e) => { contrast = Number(e.target.value); renderCanvas(); });
+      document.getElementById('zoom-slider').addEventListener('input', (e) => { zoom = Number(e.target.value); renderCanvas(); });
+      document.getElementById('custom-caption-input').addEventListener('input', (e) => { customCaption = e.target.value; renderCanvas(); });
+
+      // Stickers
+      const stickerDrawers = {
+        hat: { label: 'Santa Hat', draw: (c, s) => {
+          c.fillStyle = '#C41E3A'; c.beginPath(); c.moveTo(-36*s, 18*s); c.lineTo(0, -34*s); c.lineTo(36*s, 18*s); c.closePath(); c.fill();
+          c.fillStyle = '#F8FAFC'; c.fillRect(-40*s, 14*s, 80*s, 14*s); c.beginPath(); c.arc(0, -36*s, 9*s, 0, Math.PI*2); c.fill();
+        }},
+        antlers: { label: 'Antlers', draw: (c, s) => {
+          c.strokeStyle = '#D4AF37'; c.lineWidth = 6*s; c.lineCap = 'round';
+          c.beginPath(); c.moveTo(-18*s, 20*s); c.lineTo(-32*s, -24*s); c.moveTo(-25*s, -2*s); c.lineTo(-42*s, -8*s);
+          c.moveTo(18*s, 20*s); c.lineTo(32*s, -24*s); c.moveTo(25*s, -2*s); c.lineTo(42*s, -8*s); c.stroke();
+        }},
+        glasses: { label: 'Glasses', draw: (c, s) => {
+          c.strokeStyle = '#D4AF37'; c.lineWidth = 4*s; c.fillStyle = 'rgba(196, 30, 58, 0.35)';
+          c.beginPath(); c.arc(-22*s, 0, 16*s, 0, Math.PI*2); c.fill(); c.stroke();
+          c.beginPath(); c.arc(22*s, 0, 16*s, 0, Math.PI*2); c.fill(); c.stroke();
+          c.beginPath(); c.moveTo(-6*s, 0); c.lineTo(6*s, 0); c.stroke();
+        }},
+        beard: { label: 'Beard', draw: (c, s) => {
+          c.fillStyle = '#F8FAFC'; c.beginPath(); c.arc(0, 0, 34*s, 0, Math.PI); c.fill();
+        }},
+        snowflake: { label: 'Snowflake', draw: (c, s) => {
+          c.strokeStyle = '#F8FAFC'; c.lineWidth = 3*s;
+          for (let a = 0; a < 3; a++) {
+            c.save(); c.rotate((a * Math.PI) / 3);
+            c.beginPath(); c.moveTo(-24*s, 0); c.lineTo(24*s, 0); c.stroke(); c.restore();
+          }
+        }},
+        ornament: { label: 'Ornament', draw: (c, s) => {
+          c.fillStyle = '#C41E3A'; c.beginPath(); c.arc(0, 6*s, 22*s, 0, Math.PI*2); c.fill();
+          c.fillStyle = '#D4AF37'; c.fillRect(-7*s, -20*s, 14*s, 8*s);
+        }},
+        lights: { label: 'Lights', draw: (c, s) => {
+          const cols = ['#C41E3A', '#D4AF37', '#165B33', '#F8FAFC'];
+          cols.forEach((col, i) => {
+            c.fillStyle = col; c.beginPath(); c.arc((-36 + i*24)*s, 0, 8*s, 0, Math.PI*2); c.fill();
+          });
+        }},
+        hohoho: { label: 'Ho Ho Ho!', draw: (c, s) => {
+          c.fillStyle = '#C41E3A'; c.fillRect(-58*s, -20*s, 116*s, 40*s);
+          c.strokeStyle = '#D4AF37'; c.lineWidth = 2*s; c.strokeRect(-58*s, -20*s, 116*s, 40*s);
+          c.fillStyle = '#F8FAFC'; c.font = `bold ${Math.round(18*s)}px Lato, sans-serif`; c.textAlign = 'center'; c.textBaseline = 'middle';
+          c.fillText('HO HO HO!', 0, 0);
+        }}
+      };
+
+      document.querySelectorAll('.sticker-add-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          stickers.push({ type: btn.dataset.sticker, x: 400, y: 280, scale: 1 });
+          selectedStickerIdx = stickers.length - 1;
+          renderCanvas();
+        });
+      });
+
+      document.getElementById('sticker-size-slider').addEventListener('input', (e) => {
+        if (selectedStickerIdx >= 0 && stickers[selectedStickerIdx]) {
+          stickers[selectedStickerIdx].scale = Number(e.target.value);
+          renderCanvas();
+        }
+      });
+
+      document.getElementById('clear-stickers-btn').addEventListener('click', () => {
+        stickers = [];
+        selectedStickerIdx = -1;
+        renderCanvas();
+      });
+
+      // Canvas Pointer Dragging for Stickers
+      function getCanvasPoint(e) {
+        const rect = canvas.getBoundingClientRect();
+        return {
+          x: ((e.clientX - rect.left) / rect.width) * canvas.width,
+          y: ((e.clientY - rect.top) / rect.height) * canvas.height
+        };
+      }
+      canvas.addEventListener('pointerdown', (e) => {
+        const p = getCanvasPoint(e);
+        for (let i = stickers.length - 1; i >= 0; i--) {
+          if (Math.hypot(p.x - stickers[i].x, p.y - stickers[i].y) < 55 * stickers[i].scale) {
+            selectedStickerIdx = i;
+            dragging = true;
+            return;
+          }
+        }
+      });
+      canvas.addEventListener('pointermove', (e) => {
+        if (!dragging || selectedStickerIdx < 0) return;
+        const p = getCanvasPoint(e);
+        stickers[selectedStickerIdx].x = p.x;
+        stickers[selectedStickerIdx].y = p.y;
+        renderCanvas();
+      });
+      window.addEventListener('pointerup', () => { dragging = false; });
+
+      function buildFilterString() {
+        let f = `brightness(${brightness}%) contrast(${contrast}%)`;
+        if (activeFilter === 'warm') f += ' sepia(28%) saturate(130%)';
+        if (activeFilter === 'frosty') f += ' hue-rotate(15deg) saturate(85%)';
+        if (activeFilter === 'vintage') f += ' sepia(55%) contrast(92%)';
+        if (activeFilter === 'bw') f += ' grayscale(100%)';
+        return f;
+      }
+
+      function drawFrameOverlay() {
+        if (activeFrame === 'none') return;
+        const w = canvas.width, h = canvas.height;
+        ctx.save();
+        if (activeFrame === 'santa') {
+          ctx.strokeStyle = '#C41E3A'; ctx.lineWidth = 28; ctx.strokeRect(14, 14, w - 28, h - 28);
+          ctx.strokeStyle = '#F8FAFC'; ctx.lineWidth = 6; ctx.strokeRect(28, 28, w - 56, h - 56);
+        } else if (activeFrame === 'snowy') {
+          ctx.strokeStyle = '#DBE1FF'; ctx.lineWidth = 24; ctx.strokeRect(12, 12, w - 24, h - 24);
+          ctx.strokeStyle = '#D4AF37'; ctx.lineWidth = 3; ctx.strokeRect(26, 26, w - 52, h - 52);
+        } else if (activeFrame === 'tree') {
+          ctx.strokeStyle = '#165B33'; ctx.lineWidth = 26; ctx.strokeRect(13, 13, w - 26, h - 26);
+          ctx.strokeStyle = '#D4AF37'; ctx.lineWidth = 4; ctx.strokeRect(28, 28, w - 56, h - 56);
+        } else if (activeFrame === 'festive') {
+          ctx.strokeStyle = '#C41E3A'; ctx.lineWidth = 24; ctx.strokeRect(12, 12, w - 24, h - 24);
+          ctx.strokeStyle = '#165B33'; ctx.lineWidth = 10; ctx.strokeRect(24, 24, w - 48, h - 48);
+        } else if (activeFrame === 'newyear') {
+          ctx.strokeStyle = '#D4AF37'; ctx.lineWidth = 22; ctx.strokeRect(11, 11, w - 22, h - 22);
+        }
+        ctx.restore();
+      }
+
+      function renderCanvas() {
+        const w = canvas.width, h = canvas.height;
+        ctx.clearRect(0, 0, w, h);
+        ctx.fillStyle = '#050D25';
+        ctx.fillRect(0, 0, w, h);
+
+        ctx.save();
+        ctx.filter = buildFilterString();
+
+        if (isStripMode && stripShots.length > 0) {
+          const pad = 28;
+          const cellW = (w - pad * 3) / 2;
+          const cellH = (h - pad * 3) / 2;
+          stripShots.forEach((img, idx) => {
+            const col = idx % 2;
+            const row = Math.floor(idx / 2);
+            ctx.drawImage(img, pad + col * (cellW + pad), pad + row * (cellH + pad), cellW, cellH);
+          });
+        } else {
+          const src = (stream && video.readyState >= 2) ? video : (capturedImage || (defaultScene.complete ? defaultScene : null));
+          if (src) {
+            const sw = w * zoom;
+            const sh = h * zoom;
+            ctx.drawImage(src, (w - sw) / 2, (h - sh) / 2, sw, sh);
+          }
+        }
+        ctx.restore();
+
+        drawFrameOverlay();
+
+        // Draw Stickers
+        stickers.forEach((st) => {
+          const drawer = stickerDrawers[st.type];
+          if (!drawer) return;
+          ctx.save();
+          ctx.translate(st.x, st.y);
+          drawer.draw(ctx, st.scale);
+          ctx.restore();
+        });
+
+        // Personalized Text
+        if (customCaption.trim()) {
+          ctx.save();
+          ctx.fillStyle = 'rgba(5, 13, 37, 0.72)';
+          ctx.fillRect(40, h - 78, w - 80, 46);
+          ctx.fillStyle = '#F8FAFC';
+          ctx.font = 'bold 24px "Cormorant Infant", serif';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(customCaption.trim(), w / 2, h - 55);
+          ctx.restore();
+        }
+      }
+
+      // Live Camera Loop
+      function loop() {
+        if (stream && video.readyState >= 2 && !isStripMode) {
+          renderCanvas();
+        }
+        requestAnimationFrame(loop);
+      }
+      loop();
+
+      // Native Web Share when available
+      document.getElementById('share-btn').addEventListener('click', async () => {
+        if (navigator.share) {
+          try {
+            await navigator.share({
+              title: 'Christmas Wonderland Photo Booth',
+              text: 'Look at my festive portrait from Christmas Wonderland!'
+            });
+            feedback.textContent = 'Shared your holiday portrait!';
+          } catch (e) {}
+        } else {
+          feedback.textContent = 'Tip: Use the Stitch canvas Export menu or right-click the portrait to save & share!';
+        }
+      });
+    })();
+  </script>
+
+
+</body></html>

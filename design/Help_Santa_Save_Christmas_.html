@@ -1,0 +1,577 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Help Santa Save Christmas! — Christmas Wonderland</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a14075b46e4834bb===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D4AF37',
+        'christmas-red': '#C41E3A',
+        'forest-green': '#165B33',
+        'snow-white': '#F8FAFC',
+        'light-primary': '#9E0027',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C41E3A',
+        'light-on-primary-container': '#FFDADA',
+        'light-secondary': '#286B41',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#AAF0BB',
+        'light-on-secondary-container': '#2D6F45',
+        'light-tertiary': '#735C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#CBA72F',
+        'light-on-tertiary-container': '#4E3D00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#131A33',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D2D9FA',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3FF',
+        'light-surface-container': '#EBEDFF',
+        'light-surface-container-high': '#E3E7FF',
+        'light-surface-container-highest': '#DBE1FF',
+        'light-on-surface': '#131A33',
+        'light-surface-variant': '#FFDAD9',
+        'light-on-surface-variant': '#5B4040',
+        'light-outline': '#8F6F6F',
+        'light-outline-variant': '#E3BEBD',
+        'dark-primary': '#FFB3B4',
+        'dark-on-primary': '#680016',
+        'dark-primary-container': '#C41E3A',
+        'dark-on-primary-container': '#FFDADA',
+        'dark-secondary': '#92D6A3',
+        'dark-on-secondary': '#00391B',
+        'dark-secondary-container': '#07522B',
+        'dark-on-secondary-container': '#81C492',
+        'dark-tertiary': '#E9C349',
+        'dark-on-tertiary': '#3C2F00',
+        'dark-tertiary-container': '#CBA72F',
+        'dark-on-tertiary-container': '#4E3D00',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0A122A',
+        'dark-on-background': '#DBE1FF',
+        'dark-surface': '#0A122A',
+        'dark-surface-dim': '#0A122A',
+        'dark-surface-bright': '#313852',
+        'dark-surface-container-lowest': '#050D25',
+        'dark-surface-container-low': '#131A33',
+        'dark-surface-container': '#171E37',
+        'dark-surface-container-high': '#212942',
+        'dark-surface-container-highest': '#2C344D',
+        'dark-on-surface': '#DBE1FF',
+        'dark-surface-variant': '#5B4040',
+        'dark-on-surface-variant': '#E3BEBD',
+        'dark-outline': '#AA8989',
+        'dark-outline-variant': '#5B4040',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Infant"', 'sans-serif'],
+        'headline': ['"Cormorant Infant"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'mono-lg': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '320ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:wght@600;700&amp;family=Lato:wght@400;700&amp;family=Source+Code+Pro:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-christmas-red selection:text-snow-white">
+  <div class="relative min-h-screen flex flex-col overflow-x-hidden bg-dark-surface pb-gutter-xl">
+
+    <!-- Sticky Navigation Shell -->
+    <header class="sticky top-0 z-40 w-full bg-dark-surface/85 backdrop-blur-md border-b border-accent/20">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm md:gap-gutter-md">
+          <a href="../christmas-wonderland-home/ChristmasWonderlandHome.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container-high border border-dark-outline-variant/60 text-dark-on-surface hover:border-accent hover:text-accent font-label text-label-sm transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            <span>Village Home</span>
+          </a>
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-accent text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">sports_esports</span>
+            <span class="font-headline text-title-lg md:text-headline-md text-snow-white tracking-tight">Christmas Arcade</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <span class="px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container-lowest border border-accent/40 font-mono text-label-lg text-accent tabular-nums">
+            Score: <strong id="game-score">0</strong>
+          </span>
+          <button type="button" id="restart-game-btn" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container-high border border-dark-outline-variant/60 text-dark-on-surface hover:border-accent font-label text-label-sm transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">restart_alt</span>
+            <span>Restart</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl mx-auto w-full px-gutter-lg py-gutter-xl flex flex-col gap-gutter-xl">
+      <!-- Intro Header -->
+      <section class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs max-w-2xl">
+          <span class="font-label text-label-sm uppercase tracking-wider text-accent">Interactive Quest • Desktop &amp; Mobile</span>
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-snow-white text-balance">
+            Help Santa Save Christmas!
+          </h1>
+          <p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+            Move Santa with Arrow keys, WASD, or the on-screen controls to collect lost presents and magical stars across four North Pole rooms.
+          </p>
+        </div>
+
+        <!-- Room Selector Tabs -->
+        <div id="room-tabs" class="flex flex-wrap gap-gutter-xs"></div>
+      </section>
+
+      <!-- Main Game Stage + Achievements -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- Left: Playable Tile Grid -->
+        <div class="lg:col-span-7 rounded-xl bg-dark-surface-container/90 backdrop-blur-md border border-accent/30 p-gutter-lg shadow-2xl flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <div>
+              <h2 id="room-title" class="font-headline text-headline-md text-snow-white">Room 1: Snowy Village Gate</h2>
+              <p id="room-subtitle" class="font-body text-body-md text-dark-on-surface-variant">Collect all stars and presents, then solve the room challenge!</p>
+            </div>
+            <span id="room-items-left" class="font-label text-label-sm text-dark-tertiary shrink-0">4 Items Left</span>
+          </div>
+
+          <!-- 7x5 Snowy Tile Board -->
+          <div id="game-board" class="grid grid-cols-7 gap-gutter-xs bg-dark-surface-container-lowest p-gutter-md rounded-lg border border-accent/25 select-none"></div>
+
+          <!-- Mobile & Desktop Controls -->
+          <div class="flex flex-col sm:flex-row items-center justify-between gap-gutter-md pt-gutter-xs">
+            <div class="grid grid-cols-3 gap-gutter-xs w-36" aria-label="Movement controls">
+              <div></div>
+              <button type="button" data-dir="up" class="move-btn h-10 rounded-md bg-dark-surface-container-high border border-dark-outline-variant/60 text-snow-white hover:border-accent flex items-center justify-center" aria-label="Move Up">
+                <span class="material-symbols-outlined text-title-md">keyboard_arrow_up</span>
+              </button>
+              <div></div>
+              <button type="button" data-dir="left" class="move-btn h-10 rounded-md bg-dark-surface-container-high border border-dark-outline-variant/60 text-snow-white hover:border-accent flex items-center justify-center" aria-label="Move Left">
+                <span class="material-symbols-outlined text-title-md">keyboard_arrow_left</span>
+              </button>
+              <button type="button" data-dir="down" class="move-btn h-10 rounded-md bg-dark-surface-container-high border border-dark-outline-variant/60 text-snow-white hover:border-accent flex items-center justify-center" aria-label="Move Down">
+                <span class="material-symbols-outlined text-title-md">keyboard_arrow_down</span>
+              </button>
+              <button type="button" data-dir="right" class="move-btn h-10 rounded-md bg-dark-surface-container-high border border-dark-outline-variant/60 text-snow-white hover:border-accent flex items-center justify-center" aria-label="Move Right">
+                <span class="material-symbols-outlined text-title-md">keyboard_arrow_right</span>
+              </button>
+            </div>
+
+            <p id="game-log" class="font-body text-body-md text-dark-tertiary text-center sm:text-right" role="status">
+              Use Arrow keys, WASD, or tap any adjacent snowy tile to move Santa!
+            </p>
+          </div>
+        </div>
+
+        <!-- Right: Room Challenge & Achievements -->
+        <aside class="lg:col-span-5 flex flex-col gap-gutter-lg">
+          <!-- Room Puzzle / Challenge Card -->
+          <div class="rounded-xl bg-dark-surface-container/90 backdrop-blur-md border border-accent/35 p-gutter-xl shadow-xl flex flex-col gap-gutter-md">
+            <span class="font-label text-label-sm uppercase tracking-wider text-accent">Room Challenge</span>
+            <h3 id="challenge-title" class="font-headline text-headline-md text-snow-white">Light the Gate Lantern</h3>
+            <p id="challenge-prompt" class="font-body text-body-md text-dark-on-surface"></p>
+            <div id="challenge-options" class="flex flex-col gap-gutter-xs"></div>
+            <p id="challenge-feedback" class="font-body text-body-md text-dark-secondary" hidden role="status"></p>
+          </div>
+
+          <!-- Progress & Achievements -->
+          <div class="rounded-xl bg-dark-surface-container/90 backdrop-blur-md border border-accent/25 p-gutter-xl shadow-xl flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <h3 class="font-headline text-headline-md text-snow-white">Achievements</h3>
+              <span id="ach-count" class="font-label text-label-sm text-dark-tertiary">0 / 4 Unlocked</span>
+            </div>
+            <div id="achievements-list" class="flex flex-col gap-gutter-xs"></div>
+          </div>
+        </aside>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const COLS = 7;
+      const ROWS = 5;
+
+      const roomsData = [
+        {
+          id: 0,
+          name: 'Snowy Village Gate',
+          stars: [[0, 5], [3, 2]],
+          gifts: [[1, 3], [4, 6]],
+          trees: [[1, 1], [2, 4], [3, 5]],
+          challengeTitle: 'Gatekeeper’s Winter Riddle',
+          challengePrompt: 'What falls from the sky without ever getting hurt?',
+          options: ['Snowflakes', 'Sleigh Bells', 'Pinecones'],
+          answer: 0,
+          surprise: 'Unlocked Room 2: Elf Toy Workshop +50 Bonus Points!'
+        },
+        {
+          id: 1,
+          name: 'Elf Toy Workshop',
+          stars: [[0, 3], [4, 1]],
+          gifts: [[1, 5], [2, 2], [3, 6]],
+          trees: [[1, 2], [3, 3]],
+          challengeTitle: 'Missing Toy Gear',
+          challengePrompt: 'Which treat keeps the workshop elves energized all night?',
+          options: ['Gingerbread Cookies', 'Lemonade', 'Celery Sticks'],
+          answer: 0,
+          surprise: 'Unlocked Room 3: Reindeer Stables +50 Bonus Points!'
+        },
+        {
+          id: 2,
+          name: 'Reindeer Stables',
+          stars: [[0, 6], [2, 1], [4, 4]],
+          gifts: [[1, 4], [3, 2]],
+          trees: [[2, 3], [2, 5]],
+          challengeTitle: 'Guide the Sleigh',
+          challengePrompt: 'Which reindeer’s glowing red nose lights the foggy sky?',
+          options: ['Dasher', 'Rudolph', 'Comet'],
+          answer: 1,
+          surprise: 'Unlocked Room 4: Sleigh Launchpad +50 Bonus Points!'
+        },
+        {
+          id: 3,
+          name: 'Sleigh Launchpad',
+          stars: [[0, 4], [2, 6], [4, 2]],
+          gifts: [[1, 2], [3, 5]],
+          trees: [[1, 4], [3, 1]],
+          challengeTitle: 'Final Sleigh Ignition',
+          challengePrompt: 'Ready for takeoff! What does Santa shout as the sleigh rises?',
+          options: ['Ho Ho Ho! Merry Christmas!', 'Goodnight!', 'See you in July!'],
+          answer: 0,
+          surprise: 'You saved Christmas! Every gift is loaded and the sleigh is airborne!'
+        }
+      ];
+
+      const achievementsMeta = [
+        { id: 'first-star', title: 'Star Catcher', desc: 'Collect your first magical star' },
+        { id: 'gift-finder', title: 'Present Rescuer', desc: 'Collect 5 lost Christmas presents' },
+        { id: 'riddle-master', title: 'North Pole Explorer', desc: 'Unlock all 4 village rooms' },
+        { id: 'christmas-hero', title: 'Savior of Christmas', desc: 'Complete the Sleigh Launchpad finale' }
+      ];
+
+      let currentRoom = 0;
+      let unlockedRooms = 1;
+      let score = 0;
+      let totalGiftsCollected = 0;
+      let player = { r: 2, c: 0 };
+      let collectedMap = {};
+      let solvedRooms = new Set();
+      let unlockedAch = new Set();
+
+      const scoreEl = document.getElementById('game-score');
+      const boardEl = document.getElementById('game-board');
+      const logEl = document.getElementById('game-log');
+      const roomTabsEl = document.getElementById('room-tabs');
+
+      function initGame() {
+        currentRoom = 0;
+        unlockedRooms = 1;
+        score = 0;
+        totalGiftsCollected = 0;
+        player = { r: 2, c: 0 };
+        collectedMap = {};
+        solvedRooms.clear();
+        unlockedAch.clear();
+        logEl.textContent = 'Use Arrow keys, WASD, or tap any adjacent snowy tile to move Santa!';
+        renderAll();
+      }
+
+      function unlockAchievement(id) {
+        if (!unlockedAch.has(id)) {
+          unlockedAch.add(id);
+        }
+      }
+
+      function movePlayer(dr, dc) {
+        const nr = player.r + dr;
+        const nc = player.c + dc;
+        if (nr < 0 || nr >= ROWS || nc < 0 || nc >= COLS) return;
+
+        const room = roomsData[currentRoom];
+        if (room.trees.some(([tr, tc]) => tr === nr && tc === nc)) {
+          logEl.textContent = 'A snow-covered pine tree blocks that path!';
+          return;
+        }
+        player = { r: nr, c: nc };
+        const key = `${currentRoom}-${nr}-${nc}`;
+        if (!collectedMap[key]) {
+          if (room.stars.some(([sr, sc]) => sr === nr && sc === nc)) {
+            collectedMap[key] = true;
+            score += 25;
+            unlockAchievement('first-star');
+            logEl.textContent = 'Collected a Magical Star! (+25 pts)';
+          } else if (room.gifts.some(([gr, gc]) => gr === nr && gc === nc)) {
+            collectedMap[key] = true;
+            score += 50;
+            totalGiftsCollected++;
+            if (totalGiftsCollected >= 5) unlockAchievement('gift-finder');
+            logEl.textContent = 'Rescued a Lost Christmas Present! (+50 pts)';
+          }
+        }
+        renderAll();
+      }
+
+      function renderRoomTabs() {
+        roomTabsEl.innerHTML = roomsData.map((rm, idx) => {
+          const isUnlocked = idx < unlockedRooms;
+          const isActive = idx === currentRoom;
+          return `
+            <button
+              type="button"
+              data-room="${idx}"
+              ${!isUnlocked ? 'disabled' : ''}
+              class="room-tab px-gutter-md py-gutter-xs rounded-full font-label text-label-sm border transition-colors duration-state-change ${
+                isActive
+                  ? 'bg-christmas-red text-snow-white border-accent/50'
+                  : isUnlocked
+                    ? 'bg-dark-surface-container-high text-dark-on-surface border-dark-outline-variant/60 hover:border-accent'
+                    : 'bg-dark-surface-container-lowest text-dark-on-surface-variant/50 border-dark-outline-variant/30 cursor-not-allowed'
+              }"
+            >
+              ${isUnlocked ? `${idx + 1}. ${rm.name}` : `Locked #${idx + 1}`}
+            </button>`;
+        }).join('');
+
+        roomTabsEl.querySelectorAll('.room-tab').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const idx = Number(btn.dataset.room);
+            if (idx < unlockedRooms) {
+              currentRoom = idx;
+              player = { r: 2, c: 0 };
+              renderAll();
+            }
+          });
+        });
+      }
+
+      function renderBoard() {
+        const room = roomsData[currentRoom];
+        document.getElementById('room-title').textContent = `Room ${currentRoom + 1}: ${room.name}`;
+
+        let remaining = 0;
+        let html = '';
+        for (let r = 0; r < ROWS; r++) {
+          for (let c = 0; c < COLS; c++) {
+            const key = `${currentRoom}-${r}-${c}`;
+            const isPlayer = player.r === r && player.c === c;
+            const isTree = room.trees.some(([tr, tc]) => tr === r && tc === c);
+            const isStar = !collectedMap[key] && room.stars.some(([sr, sc]) => sr === r && sc === c);
+            const isGift = !collectedMap[key] && room.gifts.some(([gr, gc]) => gr === r && gc === c);
+            if (isStar || isGift) remaining++;
+
+            let icon = '';
+            let cellStyle = 'bg-dark-surface-container hover:border-accent/60';
+            if (isPlayer) {
+              cellStyle = 'bg-christmas-red border-accent';
+              icon = '<span class="material-symbols-outlined text-snow-white text-title-lg" style="font-variation-settings: \'FILL\' 1;">face</span>';
+            } else if (isTree) {
+              cellStyle = 'bg-dark-secondary-container/70 border-dark-secondary/30';
+              icon = '<span class="material-symbols-outlined text-dark-secondary text-title-lg">park</span>';
+            } else if (isStar) {
+              icon = '<span class="material-symbols-outlined text-accent text-title-lg" style="font-variation-settings: \'FILL\' 1;">star</span>';
+            } else if (isGift) {
+              icon = '<span class="material-symbols-outlined text-christmas-red text-title-lg" style="font-variation-settings: \'FILL\' 1;">redeem</span>';
+            }
+
+            html += `
+              <button
+                type="button"
+                data-r="${r}"
+                data-c="${c}"
+                aria-label="Tile ${r + 1},${c + 1}"
+                class="tile-btn aspect-square rounded-md border border-dark-outline-variant/40 flex items-center justify-center transition-colors duration-state-change ${cellStyle}"
+              >${icon}</button>`;
+          }
+        }
+        boardEl.innerHTML = html;
+        document.getElementById('room-items-left').textContent = `${remaining} Items Left`;
+
+        boardEl.querySelectorAll('.tile-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const tr = Number(btn.dataset.r);
+            const tc = Number(btn.dataset.c);
+            const dr = tr - player.r;
+            const dc = tc - player.c;
+            if (Math.abs(dr) + Math.abs(dc) === 1) {
+              movePlayer(dr, dc);
+            }
+          });
+        });
+      }
+
+      function renderChallenge() {
+        const room = roomsData[currentRoom];
+        const isSolved = solvedRooms.has(currentRoom);
+        document.getElementById('challenge-title').textContent = room.challengeTitle;
+        document.getElementById('challenge-prompt').textContent = room.challengePrompt;
+        const optsEl = document.getElementById('challenge-options');
+        const fbEl = document.getElementById('challenge-feedback');
+
+        optsEl.innerHTML = room.options.map((opt, idx) => `
+          <button
+            type="button"
+            data-opt="${idx}"
+            ${isSolved ? 'disabled' : ''}
+            class="challenge-opt-btn text-left px-gutter-md py-gutter-sm rounded-md border ${
+              isSolved && idx === room.answer
+                ? 'bg-dark-secondary-container border-dark-secondary text-dark-secondary'
+                : 'bg-dark-surface-container-lowest border-dark-outline-variant/60 text-snow-white hover:border-accent'
+            } font-body text-body-md transition-colors duration-state-change"
+          >${opt}</button>`).join('');
+
+        if (isSolved) {
+          fbEl.hidden = false;
+          fbEl.textContent = room.surprise;
+        } else {
+          fbEl.hidden = true;
+        }
+
+        optsEl.querySelectorAll('.challenge-opt-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const idx = Number(btn.dataset.opt);
+            if (idx === room.answer) {
+              solvedRooms.add(currentRoom);
+              score += 50;
+              if (currentRoom + 1 < roomsData.length && unlockedRooms < currentRoom + 2) {
+                unlockedRooms = currentRoom + 2;
+              }
+              if (unlockedRooms === roomsData.length) unlockAchievement('riddle-master');
+              if (currentRoom === roomsData.length - 1) unlockAchievement('christmas-hero');
+              renderAll();
+            } else {
+              fbEl.hidden = false;
+              fbEl.textContent = 'Not quite! Try another festive answer.';
+            }
+          });
+        });
+      }
+
+      function renderAchievements() {
+        document.getElementById('ach-count').textContent = `${unlockedAch.size} / ${achievementsMeta.length} Unlocked`;
+        document.getElementById('achievements-list').innerHTML = achievementsMeta.map(a => {
+          const got = unlockedAch.has(a.id);
+          return `
+            <div class="rounded-md p-gutter-sm border ${got ? 'bg-dark-secondary-container/40 border-accent/50' : 'bg-dark-surface-container-lowest/70 border-dark-outline-variant/30'} flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg ${got ? 'text-accent' : 'text-dark-on-surface-variant'}" style="font-variation-settings: 'FILL' ${got ? 1 : 0};" aria-hidden="true">emoji_events</span>
+              <div>
+                <p class="font-label text-label-sm ${got ? 'text-snow-white' : 'text-dark-on-surface-variant'}">${a.title}</p>
+                <p class="font-body text-label-sm text-dark-on-surface-variant">${a.desc}</p>
+              </div>
+            </div>`;
+        }).join('');
+      }
+
+      function renderAll() {
+        scoreEl.textContent = String(score);
+        renderRoomTabs();
+        renderBoard();
+        renderChallenge();
+        renderAchievements();
+      }
+
+      document.querySelectorAll('.move-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const dir = btn.dataset.dir;
+          if (dir === 'up') movePlayer(-1, 0);
+          if (dir === 'down') movePlayer(1, 0);
+          if (dir === 'left') movePlayer(0, -1);
+          if (dir === 'right') movePlayer(0, 1);
+        });
+      });
+
+      window.addEventListener('keydown', (e) => {
+        if (['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight'].includes(e.key)) {
+          e.preventDefault();
+        }
+        if (e.key === 'ArrowUp' || e.key === 'w' || e.key === 'W') movePlayer(-1, 0);
+        if (e.key === 'ArrowDown' || e.key === 's' || e.key === 'S') movePlayer(1, 0);
+        if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') movePlayer(0, -1);
+        if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') movePlayer(0, 1);
+      });
+
+      document.getElementById('restart-game-btn').addEventListener('click', initGame);
+      initGame();
+    })();
+  </script>
+
+
+</body></html>

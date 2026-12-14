@@ -1,0 +1,424 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Snow Globe — Christmas Wonderland</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a14075b46e4834bb===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D4AF37',
+        'christmas-red': '#C41E3A',
+        'forest-green': '#165B33',
+        'snow-white': '#F8FAFC',
+        'light-primary': '#9E0027',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C41E3A',
+        'light-on-primary-container': '#FFDADA',
+        'light-secondary': '#286B41',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#AAF0BB',
+        'light-on-secondary-container': '#2D6F45',
+        'light-tertiary': '#735C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#CBA72F',
+        'light-on-tertiary-container': '#4E3D00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#131A33',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D2D9FA',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3FF',
+        'light-surface-container': '#EBEDFF',
+        'light-surface-container-high': '#E3E7FF',
+        'light-surface-container-highest': '#DBE1FF',
+        'light-on-surface': '#131A33',
+        'light-surface-variant': '#FFDAD9',
+        'light-on-surface-variant': '#5B4040',
+        'light-outline': '#8F6F6F',
+        'light-outline-variant': '#E3BEBD',
+        'dark-primary': '#FFB3B4',
+        'dark-on-primary': '#680016',
+        'dark-primary-container': '#C41E3A',
+        'dark-on-primary-container': '#FFDADA',
+        'dark-secondary': '#92D6A3',
+        'dark-on-secondary': '#00391B',
+        'dark-secondary-container': '#07522B',
+        'dark-on-secondary-container': '#81C492',
+        'dark-tertiary': '#E9C349',
+        'dark-on-tertiary': '#3C2F00',
+        'dark-tertiary-container': '#CBA72F',
+        'dark-on-tertiary-container': '#4E3D00',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0A122A',
+        'dark-on-background': '#DBE1FF',
+        'dark-surface': '#0A122A',
+        'dark-surface-dim': '#0A122A',
+        'dark-surface-bright': '#313852',
+        'dark-surface-container-lowest': '#050D25',
+        'dark-surface-container-low': '#131A33',
+        'dark-surface-container': '#171E37',
+        'dark-surface-container-high': '#212942',
+        'dark-surface-container-highest': '#2C344D',
+        'dark-on-surface': '#DBE1FF',
+        'dark-surface-variant': '#5B4040',
+        'dark-on-surface-variant': '#E3BEBD',
+        'dark-outline': '#AA8989',
+        'dark-outline-variant': '#5B4040',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Infant"', 'sans-serif'],
+        'headline': ['"Cormorant Infant"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'mono-lg': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '320ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:wght@600;700&amp;family=Lato:wght@400;700&amp;family=Source+Code+Pro:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-christmas-red selection:text-snow-white">
+  <div class="relative min-h-screen flex flex-col overflow-x-hidden bg-dark-surface pb-gutter-xl">
+
+    <!-- Sticky Navigation Shell -->
+    <header class="sticky top-0 z-40 w-full bg-dark-surface/85 backdrop-blur-md border-b border-accent/20">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm md:gap-gutter-md">
+          <a href="../christmas-wonderland-home/ChristmasWonderlandHome.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container-high border border-dark-outline-variant/60 text-dark-on-surface hover:border-accent hover:text-accent font-label text-label-sm transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            <span>Village Home</span>
+          </a>
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-accent text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">snowing</span>
+            <span class="font-headline text-title-lg md:text-headline-md text-snow-white tracking-tight">Snow Globe Garden</span>
+          </div>
+        </div>
+
+        <button type="button" id="globe-music-btn" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container-high border border-accent/40 text-dark-tertiary hover:border-accent font-label text-label-sm transition-colors duration-state-change shrink-0">
+          <span id="globe-music-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">music_note</span>
+          <span id="globe-music-label">Play Music Box</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl mx-auto w-full px-gutter-lg py-gutter-xl flex flex-col gap-gutter-xl">
+      <!-- Intro Header -->
+      <section class="flex flex-col gap-gutter-xs max-w-2xl">
+        <span class="font-label text-label-sm uppercase tracking-wider text-accent">Crystal Keepsake • Physics Snowfall</span>
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-snow-white text-balance">
+          Interactive Snow Globe
+        </h1>
+        <p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+          Drag across the glass dome or press Shake to send a flurry of golden-lit snow swirling around the miniature Christmas village inside.
+        </p>
+      </section>
+
+      <!-- Snow Globe Stage + Controls -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <!-- Left: 3D-Styled Interactive Snow Globe -->
+        <div class="lg:col-span-7 flex flex-col items-center justify-center py-gutter-md">
+          <div id="globe-assembly" class="relative flex flex-col items-center select-none transition-transform duration-state-change">
+            <!-- Glass Sphere -->
+            <div id="globe-sphere" role="application" aria-label="Interactive Snow Globe. Drag or click to shake." class="relative w-72 h-72 sm:w-96 sm:h-96 rounded-full overflow-hidden border-2 border-accent/55 shadow-2xl cursor-grab active:cursor-grabbing bg-dark-surface-container-lowest">
+              <!-- Miniature Village Inside -->
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBmA-IfX6jUnxMIJ7cJqNe4acPDaPYDD9-Z9LEAdclCV68sylcMxDfVpvJWWDFojwbHN3QrgZ-0swLv3RD6tWTc_i02ZbCvG_L5bbl3hqoYg7rNKYJ-l6ETAkxudd9B0sLSOrVsx4A3fBhYT-w7kWh7BDULLH4yH0PBRtF97FyjPdTmHRuexxnEfJVrncn7Uq9_7oXAq7PLLThsCja1az9eWqbHOFIWZEJzH0dm0kAGLBuIn4a8PxQ-vMs" alt="Miniature snowy Christmas village inside the crystal globe" class="w-full h-full object-cover scale-105 pointer-events-none" data-stitch-original-src="636776ee5cb4191a===../../images/snow_globe_card.jpg">
+              <!-- Warm Inner Glow Layer -->
+              <div id="globe-warm-glow" class="pointer-events-none absolute inset-0 bg-accent/15 opacity-60 transition-opacity duration-surface-enter"></div>
+              <!-- Physics Snow Canvas -->
+              <canvas id="globe-snow-canvas" width="384" height="384" class="pointer-events-none absolute inset-0 w-full h-full"></canvas>
+              <!-- Glass Specular Reflections -->
+              <div class="pointer-events-none absolute inset-0 rounded-full bg-gradient-to-tr from-transparent via-transparent to-snow-white/25"></div>
+              <div class="pointer-events-none absolute top-6 left-10 w-16 h-8 rounded-full bg-snow-white/30 -rotate-45 blur-sm"></div>
+            </div>
+
+            <!-- Ornate Pedestal Base -->
+            <div class="relative -mt-6 z-10 w-56 sm:w-72 rounded-t-md rounded-b-xl bg-dark-surface-container-high border-2 border-accent/60 px-gutter-lg py-gutter-md shadow-2xl text-center">
+              <p class="font-headline text-title-lg text-accent tracking-wide">Christmas Wonderland</p>
+              <p class="font-label text-label-sm text-dark-on-surface-variant">North Pole • 2026</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Globe Controls & Ambience -->
+        <aside class="lg:col-span-5 rounded-xl bg-dark-surface-container/90 backdrop-blur-md border border-accent/30 p-gutter-xl shadow-2xl flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-md text-snow-white">Globe Controls</h2>
+            <p class="font-body text-body-md text-dark-on-surface-variant">
+              Shake gently or vigorously—the snow swirls with realistic turbulence before settling softly onto the rooftops.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <button type="button" id="shake-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center gap-gutter-xs px-gutter-xl py-gutter-sm rounded-full bg-christmas-red text-snow-white font-label text-label-lg border border-accent/50 shadow-lg hover:bg-dark-primary-container active:scale-95 transition-transform duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">cyclone</span>
+              <span data-design-text-token="label-lg">Shake Snow Globe</span>
+            </button>
+
+            <button type="button" id="reset-btn" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-dark-surface-container-high text-dark-on-surface font-label text-label-lg border border-dark-outline-variant/60 hover:border-accent transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">refresh</span>
+              <span>Reset Globe</span>
+            </button>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md pt-gutter-sm border-t border-dark-outline-variant/40">
+            <label class="flex items-center justify-between gap-gutter-md cursor-pointer">
+              <span class="font-label text-label-lg text-snow-white">Warm Candlelight Glow</span>
+              <input type="checkbox" id="glow-toggle" checked class="rounded text-christmas-red focus:ring-accent bg-dark-surface-container-lowest border-dark-outline-variant">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-lg text-snow-white">Snowfall Density</span>
+                <span id="density-label" class="font-label text-label-sm text-accent">160 Flakes</span>
+              </div>
+              <input type="range" id="density-slider" min="60" max="280" step="20" value="160" class="w-full accent-accent">
+            </label>
+          </div>
+
+          <p id="globe-status" class="font-body text-body-md text-dark-tertiary" role="status">
+            Tip: Drag your cursor or finger across the glass sphere to swirl the snow directly.
+          </p>
+        </aside>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const sphere = document.getElementById('globe-sphere');
+      const assembly = document.getElementById('globe-assembly');
+      const canvas = document.getElementById('globe-snow-canvas');
+      const ctx = canvas.getContext('2d');
+      const warmGlow = document.getElementById('globe-warm-glow');
+      const statusText = document.getElementById('globe-status');
+
+      let flakeCount = 160;
+      let flakes = [];
+      let turbulence = 0;
+
+      function createFlakes(count) {
+        flakes = Array.from({ length: count }, () => ({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          vx: (Math.random() - 0.5) * 0.4,
+          vy: Math.random() * 0.9 + 0.3,
+          r: Math.random() * 2.5 + 1.1,
+          opacity: Math.random() * 0.65 + 0.3
+        }));
+      }
+      createFlakes(flakeCount);
+
+      function shakeGlobe(power = 7.5) {
+        turbulence = Math.min(14, turbulence + power);
+        for (const f of flakes) {
+          const angle = Math.random() * Math.PI * 2;
+          const speed = (Math.random() * 0.7 + 0.4) * power;
+          f.vx += Math.cos(angle) * speed;
+          f.vy += Math.sin(angle) * speed - 1.8;
+        }
+        assembly.style.transform = 'rotate(-5deg) scale(1.02)';
+        setTimeout(() => { assembly.style.transform = 'rotate(4deg) scale(1.02)'; }, 110);
+        setTimeout(() => { assembly.style.transform = 'rotate(0deg) scale(1)'; }, 240);
+        statusText.textContent = 'Swirling winter flurry! Watch the snow settle softly over the village.';
+      }
+
+      function animate() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        const cx = canvas.width / 2;
+        const cy = canvas.height / 2;
+        const radius = canvas.width / 2 - 4;
+
+        for (const f of flakes) {
+          f.vx *= 0.97;
+          f.vy = f.vy * 0.96 + 0.045;
+          if (turbulence > 0.2) {
+            f.vx += (Math.random() - 0.5) * 0.18;
+          }
+          f.x += f.vx;
+          f.y += f.vy;
+
+          // Keep particles inside the circular globe
+          const dx = f.x - cx;
+          const dy = f.y - cy;
+          const dist = Math.hypot(dx, dy);
+          if (dist > radius) {
+            const nx = dx / dist;
+            const ny = dy / dist;
+            f.x = cx + nx * (radius - 2);
+            f.y = cy + ny * (radius - 2);
+            f.vx *= -0.4;
+            f.vy *= -0.3;
+          }
+          if (f.y > canvas.height - 26 && turbulence < 0.4) {
+            f.y = 24 + Math.random() * 30;
+            f.x = cx + (Math.random() - 0.5) * (radius * 1.3);
+            f.vy = Math.random() * 0.6 + 0.25;
+          }
+
+          ctx.beginPath();
+          ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(248, 250, 252, ${f.opacity})`;
+          ctx.fill();
+        }
+        turbulence *= 0.97;
+        requestAnimationFrame(animate);
+      }
+      animate();
+
+      // Drag or click to shake
+      let isDragging = false;
+      let lastX = 0, lastY = 0;
+      sphere.addEventListener('pointerdown', (e) => {
+        isDragging = true;
+        lastX = e.clientX;
+        lastY = e.clientY;
+        shakeGlobe(4.5);
+      });
+      window.addEventListener('pointermove', (e) => {
+        if (!isDragging) return;
+        const dx = e.clientX - lastX;
+        const dy = e.clientY - lastY;
+        const speed = Math.hypot(dx, dy);
+        if (speed > 8) {
+          shakeGlobe(Math.min(5, speed * 0.12));
+          lastX = e.clientX;
+          lastY = e.clientY;
+        }
+      });
+      window.addEventListener('pointerup', () => { isDragging = false; });
+
+      document.getElementById('shake-btn').addEventListener('click', () => shakeGlobe(8.5));
+      document.getElementById('reset-btn').addEventListener('click', () => {
+        turbulence = 0;
+        createFlakes(flakeCount);
+        statusText.textContent = 'Snow globe reset to a calm winter snowfall.';
+      });
+
+      document.getElementById('glow-toggle').addEventListener('change', (e) => {
+        warmGlow.style.opacity = e.target.checked ? '0.6' : '0';
+      });
+
+      document.getElementById('density-slider').addEventListener('input', (e) => {
+        flakeCount = Number(e.target.value);
+        document.getElementById('density-label').textContent = `${flakeCount} Flakes`;
+        createFlakes(flakeCount);
+      });
+
+      // Music Box Toggle (User-initiated only)
+      let audioCtx = null;
+      let musicTimer = null;
+      let musicPlaying = false;
+      let step = 0;
+      const melody = [392, 440, 392, 329.6, 392, 440, 392, 329.6, 587.3, 493.9, 523.3, 392];
+      const musicBtn = document.getElementById('globe-music-btn');
+      const musicLabel = document.getElementById('globe-music-label');
+
+      musicBtn.addEventListener('click', () => {
+        if (!audioCtx) {
+          const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+          if (AudioContextClass) audioCtx = new AudioContextClass();
+        }
+        if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume();
+        musicPlaying = !musicPlaying;
+        musicLabel.textContent = musicPlaying ? 'Pause Music Box' : 'Play Music Box';
+        if (musicTimer) { clearInterval(musicTimer); musicTimer = null; }
+        if (musicPlaying && audioCtx) {
+          musicTimer = setInterval(() => {
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(melody[step % melody.length], audioCtx.currentTime);
+            gain.gain.setValueAtTime(0.001, audioCtx.currentTime);
+            gain.gain.exponentialRampToValueAtTime(0.045, audioCtx.currentTime + 0.03);
+            gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 0.7);
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+            osc.start();
+            osc.stop(audioCtx.currentTime + 0.75);
+            step++;
+          }, 560);
+        }
+      });
+    })();
+  </script>
+
+
+</body></html>

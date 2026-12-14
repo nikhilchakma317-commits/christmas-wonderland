@@ -1,0 +1,1087 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Christmas Wonderland — Magical Interactive Village</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a14075b46e4834bb===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D4AF37',
+        'christmas-red': '#C41E3A',
+        'forest-green': '#165B33',
+        'snow-white': '#F8FAFC',
+        'light-primary': '#9E0027',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C41E3A',
+        'light-on-primary-container': '#FFDADA',
+        'light-secondary': '#286B41',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#AAF0BB',
+        'light-on-secondary-container': '#2D6F45',
+        'light-tertiary': '#735C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#CBA72F',
+        'light-on-tertiary-container': '#4E3D00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#131A33',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D2D9FA',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3FF',
+        'light-surface-container': '#EBEDFF',
+        'light-surface-container-high': '#E3E7FF',
+        'light-surface-container-highest': '#DBE1FF',
+        'light-on-surface': '#131A33',
+        'light-surface-variant': '#FFDAD9',
+        'light-on-surface-variant': '#5B4040',
+        'light-outline': '#8F6F6F',
+        'light-outline-variant': '#E3BEBD',
+        'dark-primary': '#FFB3B4',
+        'dark-on-primary': '#680016',
+        'dark-primary-container': '#C41E3A',
+        'dark-on-primary-container': '#FFDADA',
+        'dark-secondary': '#92D6A3',
+        'dark-on-secondary': '#00391B',
+        'dark-secondary-container': '#07522B',
+        'dark-on-secondary-container': '#81C492',
+        'dark-tertiary': '#E9C349',
+        'dark-on-tertiary': '#3C2F00',
+        'dark-tertiary-container': '#CBA72F',
+        'dark-on-tertiary-container': '#4E3D00',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0A122A',
+        'dark-on-background': '#DBE1FF',
+        'dark-surface': '#0A122A',
+        'dark-surface-dim': '#0A122A',
+        'dark-surface-bright': '#313852',
+        'dark-surface-container-lowest': '#050D25',
+        'dark-surface-container-low': '#131A33',
+        'dark-surface-container': '#171E37',
+        'dark-surface-container-high': '#212942',
+        'dark-surface-container-highest': '#2C344D',
+        'dark-on-surface': '#DBE1FF',
+        'dark-surface-variant': '#5B4040',
+        'dark-on-surface-variant': '#E3BEBD',
+        'dark-outline': '#AA8989',
+        'dark-outline-variant': '#5B4040',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Infant"', 'sans-serif'],
+        'headline': ['"Cormorant Infant"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'mono-lg': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '320ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:wght@600;700&amp;family=Lato:wght@400;700&amp;family=Source+Code+Pro:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    @keyframes sleighGlide {
+      0% { transform: translateX(-180px) translateY(12px) rotate(-3deg); opacity: 0; }
+      10% { opacity: 0.95; }
+      50% { transform: translateX(48vw) translateY(-14px) rotate(1deg); opacity: 1; }
+      90% { opacity: 0.95; }
+      100% { transform: translateX(110vw) translateY(8px) rotate(3deg); opacity: 0; }
+    }
+    .animate-sleigh {
+      animation: sleighGlide 26s linear infinite;
+    }
+
+    @keyframes starTwinkle {
+      0%, 100% { opacity: 0.45; transform: scale(0.92); }
+      50% { opacity: 1; transform: scale(1.12); }
+    }
+    .animate-twinkle {
+      animation: starTwinkle 3.2s ease-in-out infinite;
+    }
+
+    @keyframes giftBounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
+    }
+    .animate-gift-bounce:hover {
+      animation: giftBounce 0.8s ease-in-out infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .animate-sleigh, .animate-twinkle, .animate-gift-bounce {
+        animation: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-christmas-red selection:text-snow-white">
+  <div class="relative min-h-screen flex flex-col overflow-x-hidden bg-dark-surface pb-28">
+    <!-- Snowfall Canvas -->
+    <canvas id="snow-canvas" class="pointer-events-none fixed inset-0 z-30 w-full h-full" aria-hidden="true"></canvas>
+
+    <!-- Sticky Navigation -->
+    <header class="sticky top-0 z-40 w-full bg-dark-surface/85 backdrop-blur-md border-b border-accent/20">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="#top" class="flex items-center gap-gutter-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-full px-gutter-xs">
+          <span class="material-symbols-outlined text-accent text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+          <span class="font-headline text-title-lg md:text-headline-md text-snow-white tracking-tight">Christmas Wonderland</span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-gutter-lg" aria-label="Primary navigation">
+          <a href="../countdown-universe/CountdownUniverse.html" class="font-label text-label-lg text-dark-on-surface hover:text-accent transition-colors duration-state-change">Countdown</a>
+          <a href="#village" class="font-label text-label-lg text-dark-on-surface hover:text-accent transition-colors duration-state-change">Christmas Village</a>
+          <a href="../gift-room/GiftRoom.html" class="font-label text-label-lg text-dark-on-surface hover:text-accent transition-colors duration-state-change">Gift Room</a>
+          <a href="../christmas-wish-wall/ChristmasWishWall.html" class="font-label text-label-lg text-dark-on-surface hover:text-accent transition-colors duration-state-change">Wish Wall</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- Easter Egg Progress Badge -->
+          <button type="button" id="surprise-tracker-btn" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container-high border border-accent/35 text-dark-tertiary font-label text-label-sm hover:border-accent transition-colors duration-state-change" title="Click sparkling stars, the Christmas tree, the snowman, and hidden gifts to discover all surprises!">
+            <span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">auto_awesome</span>
+            <span id="egg-counter-text" data-design-text-token="label-sm">0 / 4 Surprises</span>
+          </button>
+
+          <!-- Mobile Quick Jump -->
+          <a href="#village" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-container-high border border-dark-outline-variant/60 text-snow-white" aria-label="Explore Christmas Village">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">explore</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1 flex flex-col">
+      <!-- Magical Hero Section -->
+      <section class="relative w-full min-h-[680px] flex items-center py-section px-gutter-lg overflow-hidden border-b border-accent/20">
+        <!-- Village Illustration Background -->
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBjl4ocYykRa1yzaLWSsYNVf3wYUHGVAdFkyV1DZ-gFWbKdLXyeB0-hQv9Nc0W6imz_kAr_S7NUJSX-mALmglIUOmDyePJCWETEuJS5NKQ7Rprci-YZV9b2rXHbHaNc0D0kuNVQPGL5X7PKsN5dH6_YbCjamSWda6wxtoOqm7wK3luNrPg_sbCq2igC7qRwG7tpReTZdfTzcrQH-vIlXtLT3O4hrWSCyB-TXiUlO55te7vK9HiWxcMLbyjRN3T01qtp" alt="Snowy Christmas village glowing with warm lantern light under a midnight starry sky" class="absolute inset-0 w-full h-full object-cover object-center" data-stitch-original-src="28672fbf62795ec8===../../images/hero_christmas_village.jpg">
+        <!-- Midnight Gradient Scrim for Crisp Readability -->
+        <div class="absolute inset-0 bg-gradient-to-r from-dark-surface-container-lowest/95 via-dark-surface/90 to-dark-surface/55" aria-hidden="true"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-dark-surface via-transparent to-dark-surface-container-lowest/60" aria-hidden="true"></div>
+
+        <!-- Flying Santa's Sleigh -->
+        <div class="pointer-events-none absolute top-14 left-0 z-10 animate-sleigh" aria-hidden="true">
+          <svg width="150" height="44" viewBox="0 0 150 44" fill="none" xmlns="http://www.w3.org/2000/svg" class="text-accent opacity-90 drop-shadow">
+            <path d="M18 32C28 32 38 26 45 20L52 24C44 33 31 38 14 38H8C5 38 4 34 7 33C11 32 14 32 18 32Z" fill="currentColor"></path>
+            <path d="M22 28H42L46 18H26L22 28Z" fill="#C41E3A"></path>
+            <circle cx="34" cy="14" r="4" fill="#F8FAFC"></circle>
+            <path d="M48 22C68 20 92 18 118 16" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3"></path>
+            <path d="M95 16L101 10L104 14L109 11L106 18L111 22H97L95 16Z" fill="currentColor"></path>
+            <path d="M120 14L126 8L129 12L134 9L131 16L136 20H122L120 14Z" fill="currentColor"></path>
+            <circle cx="137" cy="15" r="2" fill="#C41E3A"></circle>
+          </svg>
+        </div>
+
+        <!-- Clickable Magic Stars (Easter Egg #1) -->
+        <button type="button" id="magic-star-btn" aria-label="Wish upon the North Star" class="absolute top-12 right-16 z-20 p-gutter-sm rounded-full text-accent hover:scale-125 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent transition-transform duration-state-change animate-twinkle">
+          <span class="material-symbols-outlined text-headline-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">spark</span>
+        </button>
+
+        <div class="relative z-20 max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <!-- Left Hero Copy & Live Countdown -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="inline-flex items-center self-start gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container-lowest text-dark-tertiary border border-accent/45">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">ac_unit</span>
+              <span class="font-label text-label-sm uppercase tracking-wider" data-design-text-token="label-sm">North Pole Square • Season 2026</span>
+            </div>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-snow-white text-balance drop-shadow-lg">
+              Christmas Wonderland
+            </h1>
+
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface max-w-prose text-pretty">
+              Step beneath the lantern-lit archway into a snowy storybook village. Open wrapped surprises, mail a letter to Santa, shake the crystal snow globe, and capture festive memories with friends.
+            </p>
+
+            <!-- Live Christmas Countdown -->
+            <div id="countdown-panel" class="rounded-lg bg-dark-surface-container/85 backdrop-blur-md border border-accent/30 p-gutter-lg max-w-xl shadow-2xl">
+              <div class="flex items-center justify-between gap-gutter-sm mb-gutter-md">
+                <span class="font-label text-label-lg text-dark-tertiary flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">hourglass_top</span>
+                  <span id="countdown-heading" data-design-text-token="label-lg">Countdown to Christmas Day</span>
+                </span>
+                <span class="font-label text-label-sm text-dark-on-surface-variant" id="countdown-year-label">Dec 25</span>
+              </div>
+              <div class="grid grid-cols-4 gap-gutter-sm md:gap-gutter-md text-center">
+                <div class="rounded-md bg-dark-surface-container-lowest/90 border border-dark-outline-variant/40 py-gutter-md px-gutter-xs">
+                  <div id="cd-days" class="font-mono text-headline-md md:text-mono-lg text-snow-white tabular-nums">00</div>
+                  <div class="font-label text-label-sm text-dark-on-surface-variant">Days</div>
+                </div>
+                <div class="rounded-md bg-dark-surface-container-lowest/90 border border-dark-outline-variant/40 py-gutter-md px-gutter-xs">
+                  <div id="cd-hours" class="font-mono text-headline-md md:text-mono-lg text-snow-white tabular-nums">00</div>
+                  <div class="font-label text-label-sm text-dark-on-surface-variant">Hours</div>
+                </div>
+                <div class="rounded-md bg-dark-surface-container-lowest/90 border border-dark-outline-variant/40 py-gutter-md px-gutter-xs">
+                  <div id="cd-minutes" class="font-mono text-headline-md md:text-mono-lg text-snow-white tabular-nums">00</div>
+                  <div class="font-label text-label-sm text-dark-on-surface-variant">Minutes</div>
+                </div>
+                <div class="rounded-md bg-dark-surface-container-lowest/90 border border-dark-outline-variant/40 py-gutter-md px-gutter-xs">
+                  <div id="cd-seconds" class="font-mono text-headline-md md:text-mono-lg text-accent tabular-nums">00</div>
+                  <div class="font-label text-label-sm text-dark-on-surface-variant">Seconds</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Hero CTAs -->
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <a href="#village" id="enter-wonderland-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-christmas-red text-snow-white font-label text-label-lg border border-accent/50 shadow-xl hover:bg-dark-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent active:scale-95 transition-transform duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">explore</span>
+                <span data-design-text-token="label-lg">Enter Christmas Wonderland</span>
+              </a>
+
+              <button type="button" id="hero-sparkle-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-dark-surface-container-high/90 backdrop-blur-md text-dark-tertiary font-label text-label-lg border border-accent/45 hover:bg-dark-surface-bright focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent active:scale-95 transition-transform duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">park</span>
+                <span data-design-text-token="label-lg">Sparkle Village Tree</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Interactive Tree & Snowman Stage -->
+          <div class="lg:col-span-5 flex flex-col items-center justify-center">
+            <div class="relative w-full max-w-md rounded-xl bg-dark-surface-container/75 backdrop-blur-md border border-accent/30 p-gutter-xl shadow-2xl flex flex-col items-center gap-gutter-md">
+              <div class="flex items-center justify-between w-full">
+                <span class="font-label text-label-sm text-dark-tertiary uppercase tracking-wider">Village Square</span>
+                <span class="font-label text-label-sm text-dark-on-surface-variant">Tap tree or snowman</span>
+              </div>
+
+              <div class="relative flex items-end justify-center gap-gutter-lg py-gutter-md">
+                <!-- Interactive Christmas Tree (Easter Egg #2) -->
+                <button type="button" id="interactive-tree-btn" aria-label="Sparkle the Christmas tree lights" class="group relative focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-lg p-gutter-sm transition-transform duration-state-change hover:scale-105 active:scale-95">
+                  <svg width="168" height="210" viewBox="0 0 168 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Star Topper -->
+                    <path d="M84 6L89.5 18.5L103 20L93 29.5L95.5 43L84 36.5L72.5 43L75 29.5L65 20L78.5 18.5L84 6Z" fill="#E9C349" class="tree-star transition-opacity duration-state-change"></path>
+                    <!-- Tree Layers -->
+                    <path d="M84 32L122 84H46L84 32Z" fill="#165B33"></path>
+                    <path d="M84 66L138 128H30L84 66Z" fill="#165B33"></path>
+                    <path d="M84 104L152 174H16L84 104Z" fill="#07522B"></path>
+                    <!-- Trunk -->
+                    <rect x="72" y="174" width="24" height="28" rx="4" fill="#5B4040"></rect>
+                    <!-- Ornaments -->
+                    <circle cx="84" cy="64" r="5" fill="#C41E3A" class="tree-light"></circle>
+                    <circle cx="68" cy="102" r="5.5" fill="#E9C349" class="tree-light"></circle>
+                    <circle cx="102" cy="108" r="5" fill="#FFB3B4" class="tree-light"></circle>
+                    <circle cx="52" cy="146" r="6" fill="#E9C349" class="tree-light"></circle>
+                    <circle cx="84" cy="138" r="6" fill="#C41E3A" class="tree-light"></circle>
+                    <circle cx="116" cy="150" r="5.5" fill="#92D6A3" class="tree-light"></circle>
+                    <circle cx="66" cy="164" r="5" fill="#FFB3B4" class="tree-light"></circle>
+                    <circle cx="104" cy="166" r="5" fill="#E9C349" class="tree-light"></circle>
+                  </svg>
+                </button>
+
+                <!-- Interactive Snowman (Easter Egg #3) -->
+                <button type="button" id="interactive-snowman-btn" aria-label="Say hello to Barnaby the Snowman" class="group relative focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-lg p-gutter-xs transition-transform duration-state-change hover:scale-105 active:scale-95">
+                  <svg width="86" height="126" viewBox="0 0 86 126" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Hat -->
+                    <rect x="27" y="8" width="32" height="18" rx="3" fill="#131A33" stroke="#D4AF37" stroke-width="1.5"></rect>
+                    <rect x="20" y="24" width="46" height="5" rx="2.5" fill="#C41E3A"></rect>
+                    <!-- Head -->
+                    <circle cx="43" cy="43" r="16" fill="#F8FAFC"></circle>
+                    <circle cx="38" cy="40" r="2" fill="#131A33"></circle>
+                    <circle cx="48" cy="40" r="2" fill="#131A33"></circle>
+                    <path d="M43 44L54 46L43 49V44Z" fill="#D4AF37"></path>
+                    <!-- Scarf -->
+                    <rect x="29" y="56" width="28" height="7" rx="3.5" fill="#C41E3A"></rect>
+                    <rect x="46" y="61" width="7" height="16" rx="3" fill="#C41E3A"></rect>
+                    <!-- Body -->
+                    <circle cx="43" cy="84" r="24" fill="#F8FAFC"></circle>
+                    <circle cx="43" cy="77" r="2.5" fill="#131A33"></circle>
+                    <circle cx="43" cy="87" r="2.5" fill="#131A33"></circle>
+                    <circle cx="43" cy="97" r="2.5" fill="#131A33"></circle>
+                  </svg>
+                </button>
+              </div>
+
+              <div id="square-toast" class="w-full rounded-md bg-dark-surface-container-lowest/90 border border-accent/25 px-gutter-md py-gutter-sm text-center">
+                <p id="square-toast-text" class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">
+                  Click the Christmas tree to toggle its enchanted lights, or tap Barnaby for a winter joke.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Christmas Village Navigation Map -->
+      <section id="village" class="max-w-7xl mx-auto w-full px-gutter-lg py-section flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span class="font-label text-label-sm uppercase tracking-wider text-accent">Interactive Village Map</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-snow-white text-balance">
+              Explore the Nine Landmarks of Christmas Wonderland
+            </h2>
+            <p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+              Every cottage, studio, and garden holds its own interactive holiday experience. Choose a destination below to step inside.
+            </p>
+          </div>
+          <!-- Hidden Gift Easter Egg (#4) -->
+          <button type="button" id="hidden-gift-egg" class="inline-flex items-center gap-gutter-xs self-start md:self-auto px-gutter-md py-gutter-sm rounded-full bg-dark-surface-container border border-accent/30 text-dark-tertiary font-label text-label-sm hover:border-accent transition-colors duration-state-change animate-gift-bounce">
+            <span class="material-symbols-outlined text-title-md text-christmas-red" aria-hidden="true">featured_seasonal_and_gifts</span>
+            <span>Spot the Stray Gift</span>
+          </button>
+        </div>
+
+        <!-- 9 Village Locations Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- 1. Santa's House -->
+          <div role="button" tabindex="0" data-location="santas-house" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="village-card h-full rounded-lg bg-dark-surface-container/90 backdrop-blur-md border border-accent/25 overflow-hidden shadow-lg hover:bg-dark-surface-container-high hover:border-accent/70 hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent transition-all duration-state-change ease-state-change cursor-pointer flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC-cV0YOk3ywcUrkoAhqZHbESsbxxaM0z8zz2w61RMArZba5Zdrc52Qy06GpR6UPokib3i-NqMK-kzox_GeA03yxFXdtFl11AvrkMhBKPIzzrzuYePnhQSh6cE8XdrHJTCOcQ2hMOwRF-08JgeMDrjc4b1476xQyQAHNCWQLtjK-F5lY_pYYCMOJX-6Ju7YobjS_Ruk_Mu2BzgqLW36eFLj3hTXOa5n8KYFc7DmPfmViuzCALpPMg3gPRxR" alt="Warmly lit Santa&#39;s House cottage in the snow" class="w-full h-44 object-cover" data-stitch-original-src="41b0576e5a12186c===../../images/santas_house_card.jpg">
+            <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <h3 class="font-headline text-headline-md text-snow-white" data-design-text-token="headline-md">Santa&#39;s House</h3>
+                  <span class="material-symbols-outlined text-accent text-title-lg" aria-hidden="true">cottage</span>
+                </div>
+                <p class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">
+                  Step by the hearth, leave warm cookies for Santa, and read his personal North Pole welcome note.
+                </p>
+              </div>
+              <span class="font-label text-label-lg text-dark-tertiary inline-flex items-center gap-gutter-xs">
+                <span>Visit Parlor</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- 2. Christmas Photo Studio -->
+          <div role="button" tabindex="0" data-location="photo-studio" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="village-card h-full rounded-lg bg-dark-surface-container/90 backdrop-blur-md border border-accent/25 overflow-hidden shadow-lg hover:bg-dark-surface-container-high hover:border-accent/70 hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent transition-all duration-state-change ease-state-change cursor-pointer flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDVFliilksiiYk52a-7wLIJfBRomUdz9U6Q_Iiy3Ay4WEFP_hgfe3Yf1jJG6bVbvls6ZeJN4y8_ccisgRxtkyM7bVrwLPjEsDf-1lFkTqKLtgEaLIe3fF1kKivDv8ffsRHkDchRdWobuEIo1yRzmMs0q12IjqhvI2HhYuzbglPx7H9m3EmVvg1TXznyfJwHsuhyNXNYFUteQ2O6AVWpuwGTQoquS4HcDck8SGMZqlQZ5THwuQ8csCDaTws" alt="Festive vintage Christmas Photo Studio booth" class="w-full h-44 object-cover" data-stitch-original-src="7518d304b844e376===../../images/photo_booth_card.jpg">
+            <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <h3 class="font-headline text-headline-md text-snow-white" data-design-text-token="headline-md">Christmas Photo Studio</h3>
+                  <span class="material-symbols-outlined text-accent text-title-lg" aria-hidden="true">photo_camera</span>
+                </div>
+                <p class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">
+                  Snap live camera portraits or 4-shot photo strips with Santa hats, frames, and twinkling stickers.
+                </p>
+              </div>
+              <span class="font-label text-label-lg text-dark-tertiary inline-flex items-center gap-gutter-xs">
+                <span>Open Photo Booth</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- 3. Snow Globe Garden -->
+          <div role="button" tabindex="0" data-location="snow-globe" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="village-card h-full rounded-lg bg-dark-surface-container/90 backdrop-blur-md border border-accent/25 overflow-hidden shadow-lg hover:bg-dark-surface-container-high hover:border-accent/70 hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent transition-all duration-state-change ease-state-change cursor-pointer flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBmA-IfX6jUnxMIJ7cJqNe4acPDaPYDD9-Z9LEAdclCV68sylcMxDfVpvJWWDFojwbHN3QrgZ-0swLv3RD6tWTc_i02ZbCvG_L5bbl3hqoYg7rNKYJ-l6ETAkxudd9B0sLSOrVsx4A3fBhYT-w7kWh7BDULLH4yH0PBRtF97FyjPdTmHRuexxnEfJVrncn7Uq9_7oXAq7PLLThsCja1az9eWqbHOFIWZEJzH0dm0kAGLBuIn4a8PxQ-vMs" alt="Crystal snow globe with miniature village inside" class="w-full h-44 object-cover" data-stitch-original-src="636776ee5cb4191a===../../images/snow_globe_card.jpg">
+            <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <h3 class="font-headline text-headline-md text-snow-white" data-design-text-token="headline-md">Snow Globe Garden</h3>
+                  <span class="material-symbols-outlined text-accent text-title-lg" aria-hidden="true">snowing</span>
+                </div>
+                <p class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">
+                  Shake the crystal snow globe to swirl shimmering flurries around the miniature winter village.
+                </p>
+              </div>
+              <span class="font-label text-label-lg text-dark-tertiary inline-flex items-center gap-gutter-xs">
+                <span>Shake Snow Globe</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- 4. Gift Room -->
+          <div role="button" tabindex="0" data-location="gift-room" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="village-card h-full rounded-lg bg-dark-surface-container/90 backdrop-blur-md border border-accent/25 p-gutter-lg shadow-lg hover:bg-dark-surface-container-high hover:border-accent/70 hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent transition-all duration-state-change ease-state-change cursor-pointer flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h3 class="font-headline text-headline-md text-snow-white" data-design-text-token="headline-md">Gift Room</h3>
+                <span class="material-symbols-outlined text-christmas-red text-headline-md" aria-hidden="true">redeem</span>
+              </div>
+              <p class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">
+                Unwrap ribboned Christmas presents to uncover heartwarming quotes, rare golden keepsakes, and funny notes.
+              </p>
+            </div>
+            <span class="font-label text-label-lg text-dark-tertiary inline-flex items-center gap-gutter-xs">
+              <span>Unwrap Gifts</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </span>
+          </div>
+
+          <!-- 5. Letter Post Office -->
+          <div role="button" tabindex="0" data-location="post-office" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="village-card h-full rounded-lg bg-dark-surface-container/90 backdrop-blur-md border border-accent/25 p-gutter-lg shadow-lg hover:bg-dark-surface-container-high hover:border-accent/70 hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent transition-all duration-state-change ease-state-change cursor-pointer flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h3 class="font-headline text-headline-md text-snow-white" data-design-text-token="headline-md">Letter Post Office</h3>
+                <span class="material-symbols-outlined text-accent text-headline-md" aria-hidden="true">mail</span>
+              </div>
+              <p class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">
+                Write a letter to Santa, seal it in a wax-stamped envelope, and choose to share it or keep it private.
+              </p>
+            </div>
+            <span class="font-label text-label-lg text-dark-tertiary inline-flex items-center gap-gutter-xs">
+              <span>Write to Santa</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </span>
+          </div>
+
+          <!-- 6. Memory House -->
+          <div role="button" tabindex="0" data-location="memory-house" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="village-card h-full rounded-lg bg-dark-surface-container/90 backdrop-blur-md border border-accent/25 p-gutter-lg shadow-lg hover:bg-dark-surface-container-high hover:border-accent/70 hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent transition-all duration-state-change ease-state-change cursor-pointer flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h3 class="font-headline text-headline-md text-snow-white" data-design-text-token="headline-md">Memory House</h3>
+                <span class="material-symbols-outlined text-dark-secondary text-headline-md" aria-hidden="true">photo_library</span>
+              </div>
+              <p class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">
+                Browse Polaroid-style holiday keepsakes and pin your own cherished Christmas memory to the scrapbook.
+              </p>
+            </div>
+            <span class="font-label text-label-lg text-dark-tertiary inline-flex items-center gap-gutter-xs">
+              <span>Open Scrapbook</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </span>
+          </div>
+
+          <!-- 7. Christmas Game Arcade -->
+          <div role="button" tabindex="0" data-location="game-arcade" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="village-card h-full rounded-lg bg-dark-surface-container/90 backdrop-blur-md border border-accent/25 p-gutter-lg shadow-lg hover:bg-dark-surface-container-high hover:border-accent/70 hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent transition-all duration-state-change ease-state-change cursor-pointer flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h3 class="font-headline text-headline-md text-snow-white" data-design-text-token="headline-md">Christmas Game Arcade</h3>
+                <span class="material-symbols-outlined text-accent text-headline-md" aria-hidden="true">sports_esports</span>
+              </div>
+              <p class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">
+                Play &#34;Help Santa Save Christmas!&#34;—gather falling stars and lost presents to unlock festive achievements.
+              </p>
+            </div>
+            <span class="font-label text-label-lg text-dark-tertiary inline-flex items-center gap-gutter-xs">
+              <span>Play Mini-Game</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </span>
+          </div>
+
+          <!-- 8. Christmas Radio Station -->
+          <div role="button" tabindex="0" data-location="radio-station" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="village-card h-full rounded-lg bg-dark-surface-container/90 backdrop-blur-md border border-accent/25 p-gutter-lg shadow-lg hover:bg-dark-surface-container-high hover:border-accent/70 hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent transition-all duration-state-change ease-state-change cursor-pointer flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h3 class="font-headline text-headline-md text-snow-white" data-design-text-token="headline-md">Christmas Radio Station</h3>
+                <span class="material-symbols-outlined text-christmas-red text-headline-md" aria-hidden="true">radio</span>
+              </div>
+              <p class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">
+                Tune into music-box carols, cozy fireplace crackles, and winter wind ambience while you explore.
+              </p>
+            </div>
+            <span class="font-label text-label-lg text-dark-tertiary inline-flex items-center gap-gutter-xs">
+              <span>Tune Radio</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </span>
+          </div>
+
+          <!-- 9. Christmas Wish Wall -->
+          <div role="button" tabindex="0" data-location="wish-wall" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="village-card h-full rounded-lg bg-dark-surface-container/90 backdrop-blur-md border border-accent/25 p-gutter-lg shadow-lg hover:bg-dark-surface-container-high hover:border-accent/70 hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent transition-all duration-state-change ease-state-change cursor-pointer flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h3 class="font-headline text-headline-md text-snow-white" data-design-text-token="headline-md">Christmas Wish Wall</h3>
+                <span class="material-symbols-outlined text-accent text-headline-md" aria-hidden="true">nights_stay</span>
+              </div>
+              <p class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">
+                Hang your glowing holiday wish on the village lantern wall and send warmth to wishes from others.
+              </p>
+            </div>
+            <span class="font-label text-label-lg text-dark-tertiary inline-flex items-center gap-gutter-xs">
+              <span>View Wish Wall</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-accent/20 bg-dark-surface-container-lowest py-gutter-xl px-gutter-lg mt-gutter-xl">
+      <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-gutter-md pb-16 md:pb-0">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-accent text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+          <span class="font-headline text-title-lg text-snow-white">Christmas Wonderland</span>
+        </div>
+        <p class="font-body text-body-md text-dark-on-surface-variant text-center">
+          Created with love by Nikhil
+        </p>
+      </div>
+    </footer>
+
+    <!-- Floating Christmas Radio Player -->
+    <aside aria-label="Christmas Radio Player" class="fixed bottom-4 right-4 z-40 w-80 max-w-[calc(100vw-2rem)] rounded-lg bg-dark-surface-container-high/95 backdrop-blur-md border border-accent/40 p-gutter-md shadow-2xl flex flex-col gap-gutter-sm">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm min-w-0">
+          <span id="radio-live-dot" class="inline-block w-2.5 h-2.5 rounded-full bg-dark-outline-variant shrink-0" aria-hidden="true"></span>
+          <div class="min-w-0">
+            <p class="font-label text-label-sm text-accent uppercase tracking-wider">Christmas Radio</p>
+            <p id="radio-track-name" class="font-body text-body-md text-snow-white truncate">Last Christmas (Music Box)</p>
+          </div>
+        </div>
+        <button type="button" id="radio-mute-btn" aria-label="Mute or unmute radio" class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-dark-surface-container text-dark-on-surface hover:text-accent transition-colors duration-state-change">
+          <span id="radio-mute-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">volume_up</span>
+        </button>
+      </div>
+
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-xs">
+          <button type="button" id="radio-prev-btn" aria-label="Previous track" class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-dark-surface-container text-dark-on-surface hover:text-accent transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">skip_previous</span>
+          </button>
+          <button type="button" id="radio-play-btn" aria-label="Play or pause Christmas music" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-christmas-red text-snow-white border border-accent/40 hover:bg-dark-primary-container transition-colors duration-state-change">
+            <span id="radio-play-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">play_arrow</span>
+          </button>
+          <button type="button" id="radio-next-btn" aria-label="Next track" class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-dark-surface-container text-dark-on-surface hover:text-accent transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">skip_next</span>
+          </button>
+        </div>
+
+        <input type="range" id="radio-volume" min="0" max="100" value="55" aria-label="Radio volume" class="w-28 accent-accent cursor-pointer">
+      </div>
+    </aside>
+
+    <!-- Interactive Location Modal -->
+    <div id="location-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title" class="fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-dark-surface-container-lowest/80 backdrop-blur-md">
+      <div class="w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-xl bg-dark-surface-container-high border border-accent/40 p-gutter-xl shadow-2xl flex flex-col gap-gutter-lg">
+        <div class="flex items-start justify-between gap-gutter-md border-b border-dark-outline-variant/50 pb-gutter-md">
+          <div>
+            <span id="modal-eyebrow" class="font-label text-label-sm text-accent uppercase tracking-wider">Village Landmark</span>
+            <h3 id="modal-title" class="font-headline text-headline-lg-mobile md:text-headline-lg text-snow-white">Location</h3>
+          </div>
+          <button type="button" id="modal-close-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Close location modal" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-container text-dark-on-surface border border-dark-outline-variant/60 hover:border-accent transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <div id="modal-body" class="flex flex-col gap-gutter-md"></div>
+      </div>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="636776ee5cb4191a===../../images/snow_globe_card.jpg|||41b0576e5a12186c===../../images/santas_house_card.jpg|||7518d304b844e376===../../images/photo_booth_card.jpg">
+    (function () {
+      // 1. Safe Storage Helper
+      function safeGet(key, fallback) {
+        try {
+          const val = localStorage.getItem(key);
+          return val ? JSON.parse(val) : fallback;
+        } catch (e) {
+          return fallback;
+        }
+      }
+      function safeSet(key, value) {
+        try {
+          localStorage.setItem(key, JSON.stringify(value));
+        } catch (e) {}
+      }
+
+      // 2. Snowfall Canvas Animation
+      const snowCanvas = document.getElementById('snow-canvas');
+      const ctx = snowCanvas.getContext('2d');
+      let flakes = [];
+      function resizeSnow() {
+        snowCanvas.width = window.innerWidth;
+        snowCanvas.height = window.innerHeight;
+      }
+      function initSnow() {
+        resizeSnow();
+        const count = Math.min(85, Math.floor(window.innerWidth / 16));
+        flakes = Array.from({ length: count }, () => ({
+          x: Math.random() * snowCanvas.width,
+          y: Math.random() * snowCanvas.height,
+          r: Math.random() * 2.4 + 0.9,
+          speed: Math.random() * 0.9 + 0.4,
+          drift: Math.random() * 0.6 - 0.3,
+          opacity: Math.random() * 0.55 + 0.3
+        }));
+      }
+      function drawSnow() {
+        ctx.clearRect(0, 0, snowCanvas.width, snowCanvas.height);
+        for (const f of flakes) {
+          ctx.beginPath();
+          ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(248, 250, 252, ${f.opacity})`;
+          ctx.fill();
+          f.y += f.speed;
+          f.x += f.drift;
+          if (f.y > snowCanvas.height) {
+            f.y = -4;
+            f.x = Math.random() * snowCanvas.width;
+          }
+          if (f.x > snowCanvas.width) f.x = 0;
+          if (f.x < 0) f.x = snowCanvas.width;
+        }
+        requestAnimationFrame(drawSnow);
+      }
+      window.addEventListener('resize', resizeSnow);
+      initSnow();
+      drawSnow();
+
+      // 3. Live Christmas Countdown
+      function updateCountdown() {
+        const now = new Date();
+        let targetYear = now.getFullYear();
+        let xmas = new Date(targetYear, 11, 25, 0, 0, 0);
+        const isChristmasDay = now.getMonth() === 11 && now.getDate() === 25;
+
+        if (isChristmasDay) {
+          document.getElementById('countdown-heading').textContent = 'Merry Christmas! Today is the Day!';
+          document.getElementById('cd-days').textContent = '00';
+          document.getElementById('cd-hours').textContent = '00';
+          document.getElementById('cd-minutes').textContent = '00';
+          document.getElementById('cd-seconds').textContent = '00';
+          return;
+        }
+        if (now > xmas) {
+          targetYear += 1;
+          xmas = new Date(targetYear, 11, 25, 0, 0, 0);
+        }
+        document.getElementById('countdown-year-label').textContent = `Dec 25, ${targetYear}`;
+        const diff = Math.max(0, xmas - now);
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const mins = Math.floor((diff / (1000 * 60)) % 60);
+        const secs = Math.floor((diff / 1000) % 60);
+        document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
+        document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+        document.getElementById('cd-minutes').textContent = String(mins).padStart(2, '0');
+        document.getElementById('cd-seconds').textContent = String(secs).padStart(2, '0');
+      }
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+
+      // 4. Easter Eggs & Village Square Interactions
+      const discoveredEggs = new Set(safeGet('cw_eggs', []));
+      const eggCounterText = document.getElementById('egg-counter-text');
+      const squareToastText = document.getElementById('square-toast-text');
+
+      function recordEgg(id, message) {
+        discoveredEggs.add(id);
+        safeSet('cw_eggs', Array.from(discoveredEggs));
+        eggCounterText.textContent = `${discoveredEggs.size} / 4 Surprises`;
+        squareToastText.textContent = message;
+      }
+      eggCounterText.textContent = `${discoveredEggs.size} / 4 Surprises`;
+
+      let treeSparkling = false;
+      function toggleTreeLights() {
+        treeSparkling = !treeSparkling;
+        const lights = document.querySelectorAll('.tree-light');
+        lights.forEach((el, idx) => {
+          el.style.transition = 'opacity 0.25s ease';
+          el.style.opacity = treeSparkling ? (idx % 2 === 0 ? '1' : '0.45') : '1';
+        });
+        recordEgg('tree', treeSparkling
+          ? 'The village tree lights are shimmering in golden harmony!'
+          : 'You discovered the Enchanted Village Tree!');
+      }
+      document.getElementById('interactive-tree-btn').addEventListener('click', toggleTreeLights);
+      document.getElementById('hero-sparkle-btn').addEventListener('click', toggleTreeLights);
+
+      const snowmanJokes = [
+        'Barnaby says: "What do snowmen eat for breakfast? Frosted Flakes!"',
+        'Barnaby says: "Why was the snowman looking through the carrots? He was picking his nose!"',
+        'Barnaby says: "I tried to catch some fog earlier. I mist!"'
+      ];
+      let jokeIdx = 0;
+      document.getElementById('interactive-snowman-btn').addEventListener('click', () => {
+        recordEgg('snowman', snowmanJokes[jokeIdx % snowmanJokes.length]);
+        jokeIdx++;
+      });
+
+      document.getElementById('magic-star-btn').addEventListener('click', () => {
+        recordEgg('star', 'You wished upon the North Star! May your holidays glow with warmth.');
+      });
+
+      document.getElementById('hidden-gift-egg').addEventListener('click', () => {
+        recordEgg('stray-gift', 'Found the Stray Gift! Inside is a golden ticket for hot cocoa at Santa’s House.');
+      });
+
+      // 5. Web Audio Christmas Radio (User-interaction triggered only)
+      const tracks = [
+        { name: 'Last Christmas (Music Box)', notes: [659.25, 659.25, 587.33, 440, 659.25, 659.25, 698.46, 587.33, 587.33, 587.33, 659.25, 698.46, 659.25, 587.33, 523.25, 493.88] },
+        { name: 'Silent Night (Music Box)', notes: [392, 440, 392, 329.6, 392, 440, 392, 329.6, 587.3, 587.3, 493.9, 523.3, 523.3, 392] },
+        { name: 'Jingle Bells (Festive Chimes)', notes: [329.6, 329.6, 329.6, 329.6, 329.6, 329.6, 329.6, 392, 261.6, 293.7, 329.6] },
+        { name: 'Winter Hearth & Wind', notes: [261.6, 329.6, 392, 493.9, 392, 329.6, 293.7, 349.2, 440, 392] }
+      ];
+      let currentTrack = 0;
+      let isPlaying = false;
+      let isMuted = false;
+      let audioCtx = null;
+      let noteTimer = null;
+      let noteStep = 0;
+
+      const playIcon = document.getElementById('radio-play-icon');
+      const liveDot = document.getElementById('radio-live-dot');
+      const trackLabel = document.getElementById('radio-track-name');
+      const volumeSlider = document.getElementById('radio-volume');
+      const muteIcon = document.getElementById('radio-mute-icon');
+
+      function playChimeNote(freq) {
+        if (!audioCtx || isMuted) return;
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+        const vol = (Number(volumeSlider.value) / 100) * 0.08;
+        gain.gain.setValueAtTime(0.001, audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(Math.max(0.002, vol), audioCtx.currentTime + 0.04);
+        gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 0.85);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start();
+        osc.stop(audioCtx.currentTime + 0.9);
+      }
+
+      function toggleRadio(forcePlay) {
+        if (!audioCtx) {
+          const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+          if (AudioContextClass) audioCtx = new AudioContextClass();
+        }
+        if (audioCtx && audioCtx.state === 'suspended') {
+          audioCtx.resume();
+        }
+        isPlaying = typeof forcePlay === 'boolean' ? forcePlay : !isPlaying;
+        playIcon.textContent = isPlaying ? 'pause' : 'play_arrow';
+        liveDot.className = isPlaying
+          ? 'inline-block w-2.5 h-2.5 rounded-full bg-accent shrink-0'
+          : 'inline-block w-2.5 h-2.5 rounded-full bg-dark-outline-variant shrink-0';
+
+        if (noteTimer) {
+          clearInterval(noteTimer);
+          noteTimer = null;
+        }
+        if (isPlaying) {
+          noteTimer = setInterval(() => {
+            const notes = tracks[currentTrack].notes;
+            playChimeNote(notes[noteStep % notes.length]);
+            noteStep++;
+          }, 620);
+        }
+      }
+
+      document.getElementById('radio-play-btn').addEventListener('click', () => toggleRadio());
+      document.getElementById('radio-next-btn').addEventListener('click', () => {
+        currentTrack = (currentTrack + 1) % tracks.length;
+        noteStep = 0;
+        trackLabel.textContent = tracks[currentTrack].name;
+      });
+      document.getElementById('radio-prev-btn').addEventListener('click', () => {
+        currentTrack = (currentTrack - 1 + tracks.length) % tracks.length;
+        noteStep = 0;
+        trackLabel.textContent = tracks[currentTrack].name;
+      });
+      document.getElementById('radio-mute-btn').addEventListener('click', () => {
+        isMuted = !isMuted;
+        muteIcon.textContent = isMuted ? 'volume_off' : 'volume_up';
+      });
+
+      // 6. Interactive Village Location Modals
+      const modal = document.getElementById('location-modal');
+      const modalTitle = document.getElementById('modal-title');
+      const modalEyebrow = document.getElementById('modal-eyebrow');
+      const modalBody = document.getElementById('modal-body');
+
+      function closeModal() {
+        modal.hidden = true;
+      }
+      document.getElementById('modal-close-btn').addEventListener('click', closeModal);
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeModal();
+      });
+
+      const giftSurprises = [
+        { rarity: 'Warm Classic', title: 'Candlelight Quote', text: '"Christmas is not a time nor a season, but a state of mind."' },
+        { rarity: 'Festive Humor', title: 'Elf Dispatch', text: 'You have officially been upgraded to the Nice List (with extra hot cocoa privileges).' },
+        { rarity: 'Rare Golden Gift', title: 'Starlight Keepsake', text: 'A rare golden sleigh bell! Share this luck with someone you love today.' }
+      ];
+
+      let wishes = safeGet('cw_wishes', [
+        { name: 'Clara', text: 'Wishing everyone a peaceful snow-filled Christmas Eve!', likes: 12 },
+        { name: 'Julian', text: 'Hope my family gathers around the fireplace this year.', likes: 8 }
+      ]);
+
+      function openLocation(loc) {
+        modal.hidden = false;
+        if (loc === 'santas-house') {
+          modalEyebrow.textContent = 'North Pole Square';
+          modalTitle.textContent = "Santa's House";
+          let cookies = safeGet('cw_cookies', 0);
+          modalBody.innerHTML = `
+            <p class="font-body text-body-md text-dark-on-surface">Welcome inside! The fireplace is crackling and Santa is checking the sleigh route.</p>
+            <div class="rounded-lg bg-dark-surface-container p-gutter-lg border border-accent/25 flex items-center justify-between gap-gutter-md">
+              <div>
+                <p class="font-label text-label-lg text-snow-white">Cookies Left for Santa</p>
+                <p id="cookie-count" class="font-mono text-headline-md text-accent tabular-nums">${cookies}</p>
+              </div>
+              <button type="button" id="leave-cookie-btn" class="px-gutter-lg py-gutter-sm rounded-full bg-christmas-red text-snow-white font-label text-label-lg hover:bg-dark-primary-container transition-colors">Leave a Cookie</button>
+            </div>`;
+          document.getElementById('leave-cookie-btn').addEventListener('click', () => {
+            cookies++;
+            safeSet('cw_cookies', cookies);
+            document.getElementById('cookie-count').textContent = cookies;
+          });
+        } else if (loc === 'gift-room') {
+          modalEyebrow.textContent = 'Interactive Surprises';
+          modalTitle.textContent = 'Gift Room';
+          modalBody.innerHTML = `
+            <p class="font-body text-body-md text-dark-on-surface">Pick a wrapped Christmas box below to reveal your festive surprise.</p>
+            <div class="grid grid-cols-3 gap-gutter-md">
+              ${giftSurprises.map((g, i) => `
+                <button type="button" data-gift="${i}" class="gift-box-btn rounded-lg bg-dark-surface-container p-gutter-lg border border-accent/30 hover:border-accent flex flex-col items-center gap-gutter-sm transition-transform hover:-translate-y-1">
+                  <span class="material-symbols-outlined text-display-md-mobile text-christmas-red" aria-hidden="true">redeem</span>
+                  <span class="font-label text-label-sm text-snow-white">Box #${i + 1}</span>
+                </button>`).join('')}
+            </div>
+            <div id="gift-reveal" class="rounded-lg bg-dark-surface-container-lowest p-gutter-lg border border-accent/30 hidden"></div>`;
+          modalBody.querySelectorAll('.gift-box-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+              const g = giftSurprises[Number(btn.dataset.gift)];
+              const rev = document.getElementById('gift-reveal');
+              rev.classList.remove('hidden');
+              rev.innerHTML = `
+                <span class="font-label text-label-sm text-accent uppercase tracking-wider">${g.rarity}</span>
+                <h4 class="font-headline text-headline-md text-snow-white mt-1">${g.title}</h4>
+                <p class="font-body text-body-md text-dark-on-surface mt-2">${g.text}</p>`;
+            });
+          });
+        } else if (loc === 'post-office') {
+          modalEyebrow.textContent = 'North Pole Mail';
+          modalTitle.textContent = 'Letter Post Office';
+          modalBody.innerHTML = `
+            <form id="santa-letter-form" class="flex flex-col gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-snow-white">Your Name</span>
+                <input type="text" required placeholder="e.g. Maya" class="rounded-md bg-dark-surface-container border-dark-outline-variant text-snow-white focus:border-accent focus:ring-accent" />
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-snow-white">Letter to Santa</span>
+                <textarea rows="3" required placeholder="Dear Santa..." class="rounded-md bg-dark-surface-container border-dark-outline-variant text-snow-white focus:border-accent focus:ring-accent"></textarea>
+              </label>
+              <button type="submit" class="self-start px-gutter-xl py-gutter-sm rounded-full bg-christmas-red text-snow-white font-label text-label-lg hover:bg-dark-primary-container transition-colors">Send to Santa</button>
+            </form>
+            <div id="letter-sent-msg" class="hidden rounded-lg bg-dark-secondary-container/70 border border-dark-secondary/40 p-gutter-md text-dark-secondary font-body text-body-md"></div>`;
+          document.getElementById('santa-letter-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const msg = document.getElementById('letter-sent-msg');
+            msg.classList.remove('hidden');
+            msg.textContent = 'Your wax-sealed letter has been dispatched by sleigh to the North Pole!';
+            e.target.reset();
+          });
+        } else if (loc === 'wish-wall') {
+          modalEyebrow.textContent = 'Lantern Wall';
+          modalTitle.textContent = 'Christmas Wish Wall';
+          function renderWishes() {
+            modalBody.innerHTML = `
+              <form id="wish-form" class="flex flex-col sm:flex-row gap-gutter-sm">
+                <input type="text" id="wish-name" required placeholder="Your name" class="sm:w-36 rounded-md bg-dark-surface-container border-dark-outline-variant text-snow-white focus:border-accent focus:ring-accent" />
+                <input type="text" id="wish-text" required placeholder="Share a warm Christmas wish..." class="flex-1 rounded-md bg-dark-surface-container border-dark-outline-variant text-snow-white focus:border-accent focus:ring-accent" />
+                <button type="submit" class="px-gutter-lg py-gutter-sm rounded-full bg-christmas-red text-snow-white font-label text-label-lg">Post Wish</button>
+              </form>
+              <div class="flex flex-col gap-gutter-sm max-h-64 overflow-y-auto">
+                ${wishes.map((w, idx) => `
+                  <div class="rounded-md bg-dark-surface-container p-gutter-md border border-accent/20 flex items-center justify-between gap-gutter-md">
+                    <div>
+                      <p class="font-label text-label-sm text-accent">${w.name}</p>
+                      <p class="font-body text-body-md text-snow-white">${w.text}</p>
+                    </div>
+                    <button type="button" data-like="${idx}" class="like-wish-btn inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container-lowest border border-dark-outline-variant/50 text-dark-on-surface hover:border-accent">
+                      <span class="material-symbols-outlined text-title-md text-christmas-red" aria-hidden="true">favorite</span>
+                      <span class="font-label text-label-sm tabular-nums">${w.likes}</span>
+                    </button>
+                  </div>`).join('')}
+              </div>`;
+            document.getElementById('wish-form').addEventListener('submit', (e) => {
+              e.preventDefault();
+              const name = document.getElementById('wish-name').value.trim();
+              const text = document.getElementById('wish-text').value.trim();
+              if (name && text) {
+                wishes.unshift({ name, text, likes: 1 });
+                safeSet('cw_wishes', wishes);
+                renderWishes();
+              }
+            });
+            modalBody.querySelectorAll('.like-wish-btn').forEach(btn => {
+              btn.addEventListener('click', () => {
+                const i = Number(btn.dataset.like);
+                wishes[i].likes++;
+                safeSet('cw_wishes', wishes);
+                renderWishes();
+              });
+            });
+          }
+          renderWishes();
+        } else if (loc === 'snow-globe') {
+          modalEyebrow.textContent = 'Crystal Garden';
+          modalTitle.textContent = 'Interactive Snow Globe';
+          modalBody.innerHTML = `
+            <div class="flex flex-col items-center gap-gutter-md">
+              <div id="globe-sphere" class="relative w-56 h-56 rounded-full bg-dark-surface-container-lowest border-4 border-accent/50 overflow-hidden shadow-2xl flex items-center justify-center">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBmA-IfX6jUnxMIJ7cJqNe4acPDaPYDD9-Z9LEAdclCV68sylcMxDfVpvJWWDFojwbHN3QrgZ-0swLv3RD6tWTc_i02ZbCvG_L5bbl3hqoYg7rNKYJ-l6ETAkxudd9B0sLSOrVsx4A3fBhYT-w7kWh7BDULLH4yH0PBRtF97FyjPdTmHRuexxnEfJVrncn7Uq9_7oXAq7PLLThsCja1az9eWqbHOFIWZEJzH0dm0kAGLBuIn4a8PxQ-vMs" alt="Miniature Christmas village inside snow globe" class="w-full h-full object-cover" />
+                <div id="globe-swirl" class="pointer-events-none absolute inset-0 bg-snow-white/10 opacity-0 transition-opacity duration-surface-enter"></div>
+              </div>
+              <div class="flex items-center gap-gutter-md">
+                <button type="button" id="shake-globe-btn" class="px-gutter-lg py-gutter-sm rounded-full bg-christmas-red text-snow-white font-label text-label-lg">Shake Snow Globe</button>
+                <button type="button" id="reset-globe-btn" class="px-gutter-lg py-gutter-sm rounded-full bg-dark-surface-container text-dark-on-surface border border-dark-outline-variant font-label text-label-lg">Reset</button>
+              </div>
+            </div>`;
+          document.getElementById('shake-globe-btn').addEventListener('click', () => {
+            const g = document.getElementById('globe-sphere');
+            const s = document.getElementById('globe-swirl');
+            g.style.transform = 'rotate(-6deg) scale(1.04)';
+            s.style.opacity = '1';
+            setTimeout(() => { g.style.transform = 'rotate(5deg)'; }, 140);
+            setTimeout(() => { g.style.transform = 'rotate(0deg) scale(1)'; }, 300);
+          });
+          document.getElementById('reset-globe-btn').addEventListener('click', () => {
+            document.getElementById('globe-swirl').style.opacity = '0';
+          });
+        } else if (loc === 'game-arcade') {
+          modalEyebrow.textContent = 'Help Santa Save Christmas!';
+          modalTitle.textContent = 'Christmas Game Arcade';
+          let score = 0;
+          modalBody.innerHTML = `
+            <div class="flex items-center justify-between">
+              <span class="font-body text-body-md text-dark-on-surface">Tap the glowing star as it hops around North Pole Square!</span>
+              <span class="font-mono text-title-lg text-accent tabular-nums">Score: <strong id="mini-score">0</strong></span>
+            </div>
+            <div id="game-arena" class="relative w-full h-56 rounded-lg bg-dark-surface-container-lowest border border-accent/30 overflow-hidden">
+              <button type="button" id="catch-star-btn" class="absolute top-12 left-16 w-12 h-12 rounded-full bg-christmas-red text-accent flex items-center justify-center shadow-lg transition-all duration-state-change">
+                <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: 'FILL' 1;">star</span>
+              </button>
+            </div>`;
+          const starBtn = document.getElementById('catch-star-btn');
+          starBtn.addEventListener('click', () => {
+            score += 10;
+            document.getElementById('mini-score').textContent = score;
+            starBtn.style.top = `${Math.floor(Math.random() * 140) + 12}px`;
+            starBtn.style.left = `${Math.floor(Math.random() * 75) + 8}%`;
+          });
+        } else if (loc === 'radio-station') {
+          modalEyebrow.textContent = 'North Pole Broadcast';
+          modalTitle.textContent = 'Christmas Radio Station';
+          modalBody.innerHTML = `
+            <p class="font-body text-body-md text-dark-on-surface">Use the floating Christmas Radio player in the bottom-right corner anytime, or start the music-box stream right here.</p>
+            <button type="button" id="modal-play-radio" class="self-start px-gutter-xl py-gutter-sm rounded-full bg-christmas-red text-snow-white font-label text-label-lg">Start Music Box Stream</button>`;
+          document.getElementById('modal-play-radio').addEventListener('click', () => toggleRadio(true));
+        } else if (loc === 'photo-studio') {
+          modalEyebrow.textContent = 'Local Camera & Stickers';
+          modalTitle.textContent = 'Christmas Photo Studio';
+          modalBody.innerHTML = `
+            <p class="font-body text-body-md text-dark-on-surface">Ready for your holiday portrait? We can launch the full-screen Christmas Photo Booth with live camera preview, 3-2-1 countdown, festive frames, Santa hats, and 4-shot photo strips next!</p>
+            <p class="font-body text-body-md text-dark-tertiary">Ask in chat to open the full Christmas Photo Booth screen.</p>`;
+        } else {
+          modalEyebrow.textContent = 'Digital Scrapbook';
+          modalTitle.textContent = 'Memory House';
+          modalBody.innerHTML = `
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <div class="rounded-md bg-snow-white text-light-on-surface p-gutter-md shadow-lg">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC-cV0YOk3ywcUrkoAhqZHbESsbxxaM0z8zz2w61RMArZba5Zdrc52Qy06GpR6UPokib3i-NqMK-kzox_GeA03yxFXdtFl11AvrkMhBKPIzzrzuYePnhQSh6cE8XdrHJTCOcQ2hMOwRF-08JgeMDrjc4b1476xQyQAHNCWQLtjK-F5lY_pYYCMOJX-6Ju7YobjS_Ruk_Mu2BzgqLW36eFLj3hTXOa5n8KYFc7DmPfmViuzCALpPMg3gPRxR" alt="Christmas Eve cocoa" class="w-full h-36 object-cover rounded-sm mb-gutter-sm" />
+                <p class="font-headline text-title-lg">First Snowfall by the Hearth</p>
+                <p class="font-body text-body-md text-light-on-surface-variant">December 2025</p>
+              </div>
+              <div class="rounded-md bg-snow-white text-light-on-surface p-gutter-md shadow-lg">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDVFliilksiiYk52a-7wLIJfBRomUdz9U6Q_Iiy3Ay4WEFP_hgfe3Yf1jJG6bVbvls6ZeJN4y8_ccisgRxtkyM7bVrwLPjEsDf-1lFkTqKLtgEaLIe3fF1kKivDv8ffsRHkDchRdWobuEIo1yRzmMs0q12IjqhvI2HhYuzbglPx7H9m3EmVvg1TXznyfJwHsuhyNXNYFUteQ2O6AVWpuwGTQoquS4HcDck8SGMZqlQZ5THwuQ8csCDaTws" alt="Village lights" class="w-full h-36 object-cover rounded-sm mb-gutter-sm" />
+                <p class="font-headline text-title-lg">Lantern Walk in the Village</p>
+                <p class="font-body text-body-md text-light-on-surface-variant">December 2025</p>
+              </div>
+            </div>`;
+        }
+      }
+
+      const screenRoutes = {
+        'photo-studio': '../christmas-photo-booth/ChristmasPhotoBooth.html',
+        'snow-globe': '../interactive-snow-globe/InteractiveSnowGlobe.html',
+        'gift-room': '../gift-room/GiftRoom.html',
+        'post-office': '../letters-to-santa/LettersToSanta.html',
+        'memory-house': '../christmas-memory-lane/ChristmasMemoryLane.html',
+        'game-arcade': '../christmas-adventure-game/ChristmasAdventureGame.html',
+        'wish-wall': '../christmas-wish-wall/ChristmasWishWall.html'
+      };
+
+      document.querySelectorAll('.village-card').forEach(card => {
+        const handleSelect = () => {
+          const loc = card.dataset.location;
+          if (screenRoutes[loc]) {
+            window.location.href = screenRoutes[loc];
+          } else {
+            openLocation(loc);
+          }
+        };
+        card.addEventListener('click', handleSelect);
+        card.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            handleSelect();
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

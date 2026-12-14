@@ -1,0 +1,249 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-accent: #D4AF37;
+  --color-christmas-red: #C41E3A;
+  --color-forest-green: #165B33;
+  --color-snow-white: #F8FAFC;
+
+  --color-light-primary: #9E0027;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #C41E3A;
+  --color-light-on-primary-container: #FFDADA;
+  --color-light-secondary: #286B41;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #AAF0BB;
+  --color-light-on-secondary-container: #2D6F45;
+  --color-light-tertiary: #735C00;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #CBA72F;
+  --color-light-on-tertiary-container: #4E3D00;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #FAF8FF;
+  --color-light-on-background: #131A33;
+  --color-light-surface: #FAF8FF;
+  --color-light-surface-dim: #D2D9FA;
+  --color-light-surface-bright: #FAF8FF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F3F3FF;
+  --color-light-surface-container: #EBEDFF;
+  --color-light-surface-container-high: #E3E7FF;
+  --color-light-surface-container-highest: #DBE1FF;
+  --color-light-on-surface: #131A33;
+  --color-light-surface-variant: #FFDAD9;
+  --color-light-on-surface-variant: #5B4040;
+  --color-light-outline: #8F6F6F;
+  --color-light-outline-variant: #E3BEBD;
+
+  --color-dark-primary: #FFB3B4;
+  --color-dark-on-primary: #680016;
+  --color-dark-primary-container: #C41E3A;
+  --color-dark-on-primary-container: #FFDADA;
+  --color-dark-secondary: #92D6A3;
+  --color-dark-on-secondary: #00391B;
+  --color-dark-secondary-container: #07522B;
+  --color-dark-on-secondary-container: #81C492;
+  --color-dark-tertiary: #E9C349;
+  --color-dark-on-tertiary: #3C2F00;
+  --color-dark-tertiary-container: #CBA72F;
+  --color-dark-on-tertiary-container: #4E3D00;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-error-container: #93000A;
+  --color-dark-on-error-container: #FFDAD6;
+  --color-dark-background: #0A122A;
+  --color-dark-on-background: #DBE1FF;
+  --color-dark-surface: #0A122A;
+  --color-dark-surface-dim: #0A122A;
+  --color-dark-surface-bright: #313852;
+  --color-dark-surface-container-lowest: #050D25;
+  --color-dark-surface-container-low: #131A33;
+  --color-dark-surface-container: #171E37;
+  --color-dark-surface-container-high: #212942;
+  --color-dark-surface-container-highest: #2C344D;
+  --color-dark-on-surface: #DBE1FF;
+  --color-dark-surface-variant: #5B4040;
+  --color-dark-on-surface-variant: #E3BEBD;
+  --color-dark-outline: #AA8989;
+  --color-dark-outline-variant: #5B4040;
+
+  --font-display: "Cormorant Infant", Georgia, serif;
+  --font-headline: "Cormorant Infant", Georgia, serif;
+  --font-title: "Lato", system-ui, sans-serif;
+  --font-body: "Lato", system-ui, sans-serif;
+  --font-label: "Lato", system-ui, sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, monospace;
+
+  --text-display-lg: 4rem;
+  --text-display-lg--line-height: 4.375rem;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 700;
+
+  --text-display-lg-mobile: 2rem;
+  --text-display-lg-mobile--line-height: 2.375rem;
+  --text-display-lg-mobile--letter-spacing: -0.25px;
+  --text-display-lg-mobile--font-weight: 700;
+
+  --text-display-md: 3rem;
+  --text-display-md--line-height: 3.375rem;
+  --text-display-md--letter-spacing: -0.25px;
+  --text-display-md--font-weight: 700;
+
+  --text-display-md-mobile: 1.75rem;
+  --text-display-md-mobile--line-height: 2.125rem;
+  --text-display-md-mobile--letter-spacing: -0.2px;
+  --text-display-md-mobile--font-weight: 700;
+
+  --text-headline-lg: 2.25rem;
+  --text-headline-lg--line-height: 2.625rem;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-lg-mobile: 1.5rem;
+  --text-headline-lg-mobile--line-height: 1.875rem;
+  --text-headline-lg-mobile--font-weight: 700;
+
+  --text-headline-md: 1.75rem;
+  --text-headline-md--line-height: 2.125rem;
+  --text-headline-md--font-weight: 600;
+
+  --text-title-lg: 1.25rem;
+  --text-title-lg--line-height: 1.75rem;
+  --text-title-lg--font-weight: 700;
+
+  --text-title-md: 1rem;
+  --text-title-md--line-height: 1.5rem;
+  --text-title-md--letter-spacing: 0.1px;
+  --text-title-md--font-weight: 700;
+
+  --text-body-lg: 1.125rem;
+  --text-body-lg--line-height: 1.75rem;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 0.9375rem;
+  --text-body-md--line-height: 1.375rem;
+  --text-body-md--letter-spacing: 0.1px;
+  --text-body-md--font-weight: 400;
+
+  --text-label-lg: 0.875rem;
+  --text-label-lg--line-height: 1.25rem;
+  --text-label-lg--letter-spacing: 0.2px;
+  --text-label-lg--font-weight: 700;
+
+  --text-label-sm: 0.75rem;
+  --text-label-sm--line-height: 1rem;
+  --text-label-sm--letter-spacing: 0.4px;
+  --text-label-sm--font-weight: 700;
+
+  --text-mono-lg: 2rem;
+  --text-mono-lg--line-height: 2.25rem;
+  --text-mono-lg--letter-spacing: -0.5px;
+  --text-mono-lg--font-weight: 700;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 64px;
+  --spacing-page-margin: 24px;
+
+  --radius-sm: 6px;
+  --radius-DEFAULT: 12px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+
+  --transition-duration-state-change: 150ms;
+  --transition-duration-surface-enter: 320ms;
+  --transition-duration-surface-exit: 200ms;
+
+  --transition-timing-function-state-change: ease-out;
+  --transition-timing-function-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+  --transition-timing-function-surface-exit: cubic-bezier(0.3, 0, 1, 1);
+}
+
+@keyframes sleighGlide {
+  0% { transform: translateX(-180px) translateY(12px) rotate(-3deg); opacity: 0; }
+  10% { opacity: 0.95; }
+  50% { transform: translateX(48vw) translateY(-14px) rotate(1deg); opacity: 1; }
+  90% { opacity: 0.95; }
+  100% { transform: translateX(110vw) translateY(8px) rotate(3deg); opacity: 0; }
+}
+.animate-sleigh {
+  animation: sleighGlide 26s linear infinite;
+}
+
+@keyframes starTwinkle {
+  0%, 100% { opacity: 0.45; transform: scale(0.92); }
+  50% { opacity: 1; transform: scale(1.12); }
+}
+.animate-twinkle {
+  animation: starTwinkle 3.2s ease-in-out infinite;
+}
+
+@keyframes giftBounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+.animate-gift-bounce:hover {
+  animation: giftBounce 0.8s ease-in-out infinite;
+}
+
+@keyframes giftFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+.gift-card:hover .gift-box-svg {
+  animation: giftFloat 1.2s ease-in-out infinite;
+}
+
+@keyframes revealPop {
+  0% { opacity: 0; transform: scale(0.94) translateY(8px); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+.animate-reveal {
+  animation: revealPop 280ms cubic-bezier(0.2, 0, 0, 1) forwards;
+}
+
+@keyframes wishAppear {
+  0% { opacity: 0; transform: translateY(10px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+.animate-wish {
+  animation: wishAppear 280ms cubic-bezier(0.2, 0, 0, 1) forwards;
+}
+
+@keyframes flyToNorthPole {
+  0% { transform: translateY(0) scale(1) rotate(0deg); opacity: 1; }
+  40% { transform: translateY(-28px) scale(1.04) rotate(-4deg); opacity: 1; }
+  100% { transform: translateY(-140px) translateX(80px) scale(0.7) rotate(10deg); opacity: 0; }
+}
+.animate-fly-away {
+  animation: flyToNorthPole 900ms cubic-bezier(0.2, 0, 0, 1) forwards;
+}
+
+@keyframes sparklePop {
+  0% { transform: scale(0.85); opacity: 0; }
+  55% { transform: scale(1.04); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+.animate-sparkle-reveal {
+  animation: sparklePop 360ms cubic-bezier(0.2, 0, 0, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-sleigh,
+  .animate-twinkle,
+  .animate-gift-bounce,
+  .gift-card:hover .gift-box-svg,
+  .animate-reveal,
+  .animate-wish,
+  .animate-fly-away,
+  .animate-sparkle-reveal {
+    animation: none !important;
+  }
+}
